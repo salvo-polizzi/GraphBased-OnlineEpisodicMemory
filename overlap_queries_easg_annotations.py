@@ -4,7 +4,8 @@ EGO4D_PATH = "ego4d_data/v2/annotations"
 EASG_PATH = "EASG"
 
 def filter_video_uids_duplicates(video_uids, data_name):
-    print("total " + data_name + ": " + str(len(video_uids)))
+    init_len = len(video_uids)
+    print("total " + data_name + ": " + str(init_len))
     count_uids = {}
     for uid in video_uids:
         if uid in count_uids:
@@ -18,19 +19,21 @@ def filter_video_uids_duplicates(video_uids, data_name):
         while count_uids[uid] > 1:
             video_uids.remove(uid)
             count_uids[uid] -= 1
-    print("filtered " + data_name + ": " + str(len(video_uids)))
+    if init_len > len(video_uids):
+        print("filtered " + data_name + ": " + str(len(video_uids)))
 
-def compare_video_uids(moments_uids, easg_uids):
+def compare_video_uids(queries_uids, easg_uids, print_list=False):
     num_overlap = 0
     list_overlap = []
-    for moment_video_uid in moments_uids:
+    for moment_video_uid in queries_uids:
         for easg_video_uid in easg_uids:
             if moment_video_uid == easg_video_uid:
                 num_overlap += 1
                 list_overlap.append(moment_video_uid)
                 break
     print("total overlap: " + str(num_overlap))
-    print("list: " + str(list_overlap))
+    if print_list:
+        print("list: " + str(list_overlap))
 
 
 def main():
@@ -41,6 +44,14 @@ def main():
         moments_val_data = json.load(val_file)
     with open(f"{EGO4D_PATH}/moments_test_unannotated.json", "r") as unannot_file:
         moments_unannot_data = json.load(unannot_file)
+
+    # load nlq annotations
+    with open(f"{EGO4D_PATH}/nlq_train.json", "r") as train_file:
+        nlq_train_data = json.load(train_file)
+    with open(f"{EGO4D_PATH}/nlq_val.json", "r") as val_file:
+        nlq_val_data = json.load(val_file)
+    with open(f"{EGO4D_PATH}/nlq_test_unannotated.json", "r") as unannot_file:
+        nlq_unannot_data = json.load(unannot_file)
 
     # load EASG annotations
     with open(f"{EASG_PATH}/EASG_unict_master_final.json", "r") as easg_file:
@@ -57,17 +68,36 @@ def main():
         video["video_uid"] for video in moments_unannot_data["videos"]
     ]
 
+    # gather nlq video_uids into lists
+    nlq_train_video_uids = [
+        video["video_uid"] for video in nlq_train_data["videos"]
+    ]
+    nlq_val_video_uids = [
+        video["video_uid"] for video in nlq_val_data["videos"]
+    ]
+    nlq_unannot_video_uids = [
+        video["video_uid"] for video in nlq_unannot_data["videos"]
+    ]
+    
     # put toghether into a single list
     moments_video_uids = (
         moments_train_video_uids + moments_val_video_uids + moments_unannot_video_uids
+    )
+    nlq_video_uids = (
+        nlq_train_video_uids + nlq_val_video_uids + nlq_unannot_video_uids
     )
 
     # gather easg video_uids into a list
     easg_video_uids = [easg_data[element]["video_uid"] for element in easg_data]
 
     filter_video_uids_duplicates(moments_video_uids, 'moments_uids')
+    filter_video_uids_duplicates(nlq_video_uids, 'nlq_uids')
     filter_video_uids_duplicates(easg_video_uids, 'easg_uids')
+
+    print("##########OVERLAP MQ#############")
     compare_video_uids(moments_video_uids, easg_video_uids)
+    print("##########OVERLAP NLQ############")
+    compare_video_uids(nlq_video_uids, easg_video_uids)
 
 
 if __name__ == "__main__":
