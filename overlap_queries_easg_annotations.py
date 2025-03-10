@@ -3,6 +3,7 @@ import json
 EGO4D_PATH = "ego4d_data/v2/annotations"
 EASG_PATH = "EASG"
 
+
 def filter_video_uids_duplicates(video_uids, data_name):
     init_len = len(video_uids)
     print("total " + data_name + ": " + str(init_len))
@@ -22,18 +23,44 @@ def filter_video_uids_duplicates(video_uids, data_name):
     if init_len > len(video_uids):
         print("filtered " + data_name + ": " + str(len(video_uids)))
 
+
+def get_num_queries_from_overlap_uids(
+    data, overlap_video_uids, data_name, is_nlq=False, show_num_queries_per_video=False
+):
+    num_queries = 0
+    for video_uid in overlap_video_uids:
+        for video in data["videos"]:
+            if video["video_uid"] == video_uid:
+                num_queries_video = 0
+                for clip in video["clips"]:
+                    for annotation in clip["annotations"]:
+                        if not is_nlq:
+                            num_queries += len(annotation["labels"])
+                            num_queries_video += len(annotation["labels"])
+                        else:
+                            num_queries += len(annotation["language_queries"])
+                            num_queries_video += len(annotation["language_queries"])
+                if show_num_queries_per_video:
+                    print(
+                        "uid: " + str(video_uid) + ", queries: " + str(num_query_video)
+                    )
+                break
+    print("total overlap queries " + data_name + ": " + str(num_queries))
+
+
 def compare_video_uids(queries_uids, easg_uids, print_list=False):
     num_overlap = 0
     list_overlap = []
-    for moment_video_uid in queries_uids:
+    for query_video_uid in queries_uids:
         for easg_video_uid in easg_uids:
-            if moment_video_uid == easg_video_uid:
+            if query_video_uid == easg_video_uid:
                 num_overlap += 1
-                list_overlap.append(moment_video_uid)
+                list_overlap.append(query_video_uid)
                 break
     print("total overlap: " + str(num_overlap))
     if print_list:
         print("list: " + str(list_overlap))
+    return list_overlap
 
 
 def main():
@@ -69,35 +96,41 @@ def main():
     ]
 
     # gather nlq video_uids into lists
-    nlq_train_video_uids = [
-        video["video_uid"] for video in nlq_train_data["videos"]
-    ]
-    nlq_val_video_uids = [
-        video["video_uid"] for video in nlq_val_data["videos"]
-    ]
+    nlq_train_video_uids = [video["video_uid"] for video in nlq_train_data["videos"]]
+    nlq_val_video_uids = [video["video_uid"] for video in nlq_val_data["videos"]]
     nlq_unannot_video_uids = [
         video["video_uid"] for video in nlq_unannot_data["videos"]
     ]
-    
+
     # put toghether into a single list
     moments_video_uids = (
         moments_train_video_uids + moments_val_video_uids + moments_unannot_video_uids
     )
-    nlq_video_uids = (
-        nlq_train_video_uids + nlq_val_video_uids + nlq_unannot_video_uids
-    )
+    nlq_video_uids = nlq_train_video_uids + nlq_val_video_uids + nlq_unannot_video_uids
 
     # gather easg video_uids into a list
     easg_video_uids = [easg_data[element]["video_uid"] for element in easg_data]
 
-    filter_video_uids_duplicates(moments_video_uids, 'moments_uids')
-    filter_video_uids_duplicates(nlq_video_uids, 'nlq_uids')
-    filter_video_uids_duplicates(easg_video_uids, 'easg_uids')
+    filter_video_uids_duplicates(moments_video_uids, "moments_video_uids")
+    filter_video_uids_duplicates(nlq_video_uids, "nlq_video_uids")
+    filter_video_uids_duplicates(easg_video_uids, "easg_video_uids")
 
     print("##########OVERLAP MQ#############")
     compare_video_uids(moments_video_uids, easg_video_uids)
+    get_num_queries_from_overlap_uids(
+        moments_train_data, moments_video_uids, "moments_train_data"
+    )
+    get_num_queries_from_overlap_uids(
+        moments_val_data, moments_video_uids, "moments_val_data"
+    )
     print("##########OVERLAP NLQ############")
     compare_video_uids(nlq_video_uids, easg_video_uids)
+    get_num_queries_from_overlap_uids(
+        nlq_train_data, nlq_video_uids, "nlq_train_data", is_nlq=True
+    )
+    get_num_queries_from_overlap_uids(
+        nlq_val_data, nlq_video_uids, "nlq_val_data", is_nlq=True
+    )
 
 
 if __name__ == "__main__":
