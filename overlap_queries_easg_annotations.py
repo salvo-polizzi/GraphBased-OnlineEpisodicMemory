@@ -25,11 +25,15 @@ def filter_video_uids_duplicates(video_uids, data_name):
 
 
 def get_num_queries_from_overlap_uids(
-    data, overlap_video_uids, data_name, is_nlq=False, show_num_queries_per_video=False
+    videos,
+    overlap_video_uids,
+    data_name,
+    is_nlq=False,
+    show_num_queries_per_video=False,
 ):
     num_queries = 0
     for video_uid in overlap_video_uids:
-        for video in data["videos"]:
+        for video in videos:
             if video["video_uid"] == video_uid:
                 num_queries_video = 0
                 for clip in video["clips"]:
@@ -84,29 +88,19 @@ def main():
     with open(f"{EASG_PATH}/EASG_unict_master_final.json", "r") as easg_file:
         easg_data = json.load(easg_file)
 
-    # gather moments video_uids into lists
-    moments_train_video_uids = [
-        video["video_uid"] for video in moments_train_data["videos"]
-    ]
-    moments_val_video_uids = [
-        video["video_uid"] for video in moments_val_data["videos"]
-    ]
-    moments_unannot_video_uids = [
-        video["video_uid"] for video in moments_unannot_data["videos"]
-    ]
-
-    # gather nlq video_uids into lists
-    nlq_train_video_uids = [video["video_uid"] for video in nlq_train_data["videos"]]
-    nlq_val_video_uids = [video["video_uid"] for video in nlq_val_data["videos"]]
-    nlq_unannot_video_uids = [
-        video["video_uid"] for video in nlq_unannot_data["videos"]
-    ]
-
     # put toghether into a single list
-    moments_video_uids = (
-        moments_train_video_uids + moments_val_video_uids + moments_unannot_video_uids
+    moments_videos = (
+        moments_train_data["videos"]
+        + moments_val_data["videos"]
+        + moments_unannot_data["videos"]
     )
-    nlq_video_uids = nlq_train_video_uids + nlq_val_video_uids + nlq_unannot_video_uids
+    nlq_videos = (
+        nlq_train_data["videos"] + nlq_val_data["videos"] + nlq_unannot_data["videos"]
+    )
+
+    # gather moments video_uids into lists
+    moments_video_uids = [video["video_uid"] for video in moments_videos]
+    nlq_video_uids = [video["video_uid"] for video in nlq_videos]
 
     # gather easg video_uids into a list
     easg_video_uids = [easg_data[element]["video_uid"] for element in easg_data]
@@ -116,21 +110,23 @@ def main():
     filter_video_uids_duplicates(easg_video_uids, "easg_video_uids")
 
     print("##########OVERLAP MQ#############")
-    compare_video_uids(moments_video_uids, easg_video_uids)
+    moment_overlaps_uids = compare_video_uids(moments_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
-        moments_train_data, moments_video_uids, "moments_train_data"
+        moments_train_data["videos"], moment_overlaps_uids, "moments_train_data"
     )
     get_num_queries_from_overlap_uids(
-        moments_val_data, moments_video_uids, "moments_val_data"
+        moments_val_data["videos"], moment_overlaps_uids, "moments_val_data"
     )
+    get_num_queries_from_overlap_uids(moments_videos, moment_overlaps_uids, "moments")
     print("##########OVERLAP NLQ############")
-    compare_video_uids(nlq_video_uids, easg_video_uids)
+    nlq_overlaps_uids = compare_video_uids(nlq_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
-        nlq_train_data, nlq_video_uids, "nlq_train_data", is_nlq=True
+        nlq_train_data["videos"], nlq_overlaps_uids, "nlq_train_data", is_nlq=True
     )
     get_num_queries_from_overlap_uids(
-        nlq_val_data, nlq_video_uids, "nlq_val_data", is_nlq=True
+        nlq_val_data["videos"], nlq_overlaps_uids, "nlq_val_data", is_nlq=True
     )
+    get_num_queries_from_overlap_uids(nlq_videos, nlq_overlaps_uids, "nlq", is_nlq=True)
 
 
 if __name__ == "__main__":
