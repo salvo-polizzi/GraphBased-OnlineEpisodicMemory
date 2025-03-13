@@ -52,7 +52,7 @@ def get_num_queries_from_overlap_uids(
     print("total overlap queries " + data_name + ": " + str(num_queries))
 
 
-def compare_video_uids(queries_uids, easg_uids, print_list=False):
+def get_overlap_video_uids(queries_uids, easg_uids, print_list=False):
     num_overlap = 0
     list_overlap = []
     for query_video_uid in queries_uids:
@@ -110,7 +110,7 @@ def main():
     filter_video_uids_duplicates(easg_video_uids, "easg_video_uids")
 
     print("##########OVERLAP MQ#############")
-    moment_overlaps_uids = compare_video_uids(moments_video_uids, easg_video_uids)
+    moment_overlaps_uids = get_overlap_video_uids(moments_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
         moments_train_data["videos"], moment_overlaps_uids, "moments_train_data"
     )
@@ -118,8 +118,9 @@ def main():
         moments_val_data["videos"], moment_overlaps_uids, "moments_val_data"
     )
     get_num_queries_from_overlap_uids(moments_videos, moment_overlaps_uids, "moments")
+
     print("##########OVERLAP NLQ############")
-    nlq_overlaps_uids = compare_video_uids(nlq_video_uids, easg_video_uids)
+    nlq_overlaps_uids = get_overlap_video_uids(nlq_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
         nlq_train_data["videos"], nlq_overlaps_uids, "nlq_train_data", is_nlq=True
     )
