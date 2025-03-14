@@ -67,6 +67,32 @@ def get_overlap_video_uids(queries_uids, easg_uids, print_list=False):
     return list_overlap
 
 
+def create_json_benchmark(video_uids_overlap, easg_graphs, mq_videos, nlq_videos):
+    benchmark = {}
+    for uid in video_uids_overlap:
+        item_to_annotate = ""
+        for item in easg_graphs:
+            if easg_graphs[item]["video_uid"] == uid:
+                item_to_annotate = item
+                benchmark[item] = easg_graphs[item]
+                break
+        for video in mq_videos:
+            mq_annotations = []
+            if video["video_uid"] == uid:
+                for clip in video["clips"]:
+                    mq_annotations += clip["annotations"]
+                benchmark[item_to_annotate]["mq_annotations"] = mq_annotations
+                break
+        for video in nlq_videos:
+            nlq_annotations = []
+            if video["video_uid"] == uid:
+                for clip in video["clips"]:
+                    nlq_annotations += clip["annotations"]
+                benchmark[item_to_annotate]["nlq_annotations"] = nlq_annotations
+                break
+    return benchmark
+
+
 def main():
     # load moments annotations
     with open(f"{EGO4D_PATH}/moments_train.json", "r") as train_file:
@@ -128,6 +154,15 @@ def main():
         nlq_val_data["videos"], nlq_overlaps_uids, "nlq_val_data", is_nlq=True
     )
     get_num_queries_from_overlap_uids(nlq_videos, nlq_overlaps_uids, "nlq", is_nlq=True)
+
+    # creating benchmark
+    total_overlaps_uids = moment_overlaps_uids + nlq_overlaps_uids
+    benchmark = create_json_benchmark(
+        total_overlaps_uids, easg_data, moments_videos, nlq_videos
+    )
+    with open("benchmark.json", "w") as benchmark_file:
+        json.dump(benchmark, benchmark_file, indent=4)
+    print("benchmark effetively created")
 
 
 if __name__ == "__main__":
