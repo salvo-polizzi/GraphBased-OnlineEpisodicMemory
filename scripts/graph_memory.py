@@ -28,7 +28,7 @@ def create_graph_memory(benchmark):
             graph_txt += first_triplet + other_triplets + "\n"
             if "CW" not in line:
                 count_not_cw += 1
-            line.append(graph_txt)
+            line.append(graph_txt.strip())
             lines.append(line)
 
     with open("graphs.csv", "w", newline='') as graph_file:
