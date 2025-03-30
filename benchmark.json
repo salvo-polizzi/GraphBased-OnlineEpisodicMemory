@@ -3179,7 +3179,8 @@
                         "video_end_time": 428.8580286,
                         "video_start_frame": 12665,
                         "video_end_frame": 12866,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -3194,7 +3195,8 @@
                         "video_end_time": 429.24602860000005,
                         "video_start_frame": 12674,
                         "video_end_frame": 12878,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -3209,7 +3211,8 @@
                         "video_end_time": 428.0210286,
                         "video_start_frame": 10154,
                         "video_end_frame": 12841,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 189.32303,
@@ -3357,7 +3360,8 @@
                             "[verb_not_applicable]",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "6ed7cb3e-4f03-4830-a487-093aac84c8bd"
@@ -4721,7 +4725,8 @@
                         "video_end_time": 264.7300286,
                         "video_start_frame": 7849,
                         "video_end_frame": 7942,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -10651,7 +10656,8 @@
                         "video_end_time": 643.5763486,
                         "video_start_frame": 18870,
                         "video_end_frame": 19308,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -10686,7 +10692,8 @@
                         "video_end_time": 773.4960285999999,
                         "video_start_frame": 18863,
                         "video_end_frame": 23205,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -10711,7 +10718,8 @@
                         "video_end_time": 677.5729586,
                         "video_start_frame": 20275,
                         "video_end_frame": 20328,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             }
@@ -12478,7 +12486,8 @@
                         "video_end_time": 97.5298086,
                         "video_start_frame": 2435,
                         "video_end_frame": 2926,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             }
@@ -18988,7 +18997,8 @@
                         "video_end_time": 1685.37174,
                         "video_start_frame": 49563,
                         "video_end_frame": 50561,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 366.23396,
@@ -18998,7 +19008,8 @@
                         "video_end_time": 1634.79401,
                         "video_start_frame": 48787,
                         "video_end_frame": 49044,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 22.4202,
@@ -19023,7 +19034,8 @@
                         "video_end_time": 1683.03,
                         "video_start_frame": 50342,
                         "video_end_frame": 50491,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 381.911,
@@ -19033,7 +19045,8 @@
                         "video_end_time": 1650.93,
                         "video_start_frame": 49257,
                         "video_end_frame": 49528,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -19048,7 +19061,8 @@
                         "video_end_time": 1681.86413,
                         "video_start_frame": 50359,
                         "video_end_frame": 50456,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 448.77627,
@@ -19058,7 +19072,8 @@
                         "video_end_time": 1733.10475,
                         "video_start_frame": 51263,
                         "video_end_frame": 51993,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 6.84933,
@@ -20352,8 +20367,7 @@
         "split": "train",
         "video_uid": "9a63a726-df18-4114-9113-86e04fba8eff",
         "W": 1440,
-        "H": 1080,
-        "mq_annotations": []
+        "H": 1080
     },
     "4fcddb9e-38ad-4948-acf6-dd76e87f7eb3": {
         "graphs": [
@@ -21780,7 +21794,8 @@
                         "video_end_time": 707.8023333333333,
                         "video_start_frame": 20102,
                         "video_end_frame": 21234,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 418.5856,
@@ -34110,7 +34125,8 @@
                         "video_end_time": 1296.5543619333332,
                         "video_start_frame": 38695,
                         "video_end_frame": 38897,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 449.20193,
@@ -34120,7 +34136,8 @@
                         "video_end_time": 1297.7562919333332,
                         "video_start_frame": 38933,
                         "video_end_frame": 38933,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 475.84356,
@@ -34180,7 +34197,8 @@
                         "video_end_time": 1296.5006619333333,
                         "video_start_frame": 38696,
                         "video_end_frame": 38895,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 456.46503,
@@ -34340,7 +34358,8 @@
                             "[verb_not_applicable]",
                             "held it",
                             "hold"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 427.0,
@@ -34465,7 +34484,8 @@
                             "Where did I put the tester?",
                             "tester",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 372.02546,
@@ -34487,7 +34507,8 @@
                             "[verb_not_applicable]",
                             "did I open",
                             "open"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "d441578e-c373-4eda-9c67-2f7c698f6038"
@@ -36941,7 +36962,8 @@
                         "video_end_time": 453.053,
                         "video_start_frame": 13420,
                         "video_end_frame": 13592,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 274.75075,
@@ -37001,7 +37023,8 @@
                         "video_end_time": 345.0,
                         "video_start_frame": 10185,
                         "video_end_frame": 10350,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 363.36944,
@@ -37011,7 +37034,8 @@
                         "video_end_time": 368.0,
                         "video_start_frame": 10901,
                         "video_end_frame": 11040,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 383.48208,
@@ -37021,7 +37045,8 @@
                         "video_end_time": 480.0,
                         "video_start_frame": 11504,
                         "video_end_frame": 14400,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             }
@@ -39528,7 +39553,8 @@
                         "video_end_time": 128.09615526666667,
                         "video_start_frame": 3596,
                         "video_end_frame": 3843,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 163.61249,
@@ -39538,7 +39564,8 @@
                         "video_end_time": 183.42821526666665,
                         "video_start_frame": 4908,
                         "video_end_frame": 5503,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -39563,7 +39590,8 @@
                         "video_end_time": 169.85769526666667,
                         "video_start_frame": 1496,
                         "video_end_frame": 5096,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -39578,7 +39606,8 @@
                         "video_end_time": 42.36769526666667,
                         "video_start_frame": 773,
                         "video_end_frame": 1271,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 466.69815,
@@ -39859,7 +39888,8 @@
                         "video_end_time": 1030.89287,
                         "video_start_frame": 30832,
                         "video_end_frame": 30927,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -39884,7 +39914,8 @@
                         "video_end_time": 1030.8,
                         "video_start_frame": 30848,
                         "video_end_frame": 30924,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 355.82606,
@@ -41210,7 +41241,8 @@
                         "video_end_time": 224.149,
                         "video_start_frame": 6576,
                         "video_end_frame": 6724,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -46946,7 +46978,8 @@
                         "video_end_time": 920.0210286,
                         "video_start_frame": 27597,
                         "video_end_frame": 27601,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -46961,7 +46994,8 @@
                         "video_end_time": 921.2157386,
                         "video_start_frame": 27538,
                         "video_end_frame": 27637,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -51219,7 +51253,8 @@
                         "video_end_time": 180.04111,
                         "video_start_frame": 5321,
                         "video_end_frame": 5401,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 474.21596,
@@ -51414,7 +51449,8 @@
                             "Where was the fan?",
                             "fan",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 61.72363,
@@ -51432,7 +51468,8 @@
                             "What did i put in the screw driver ?",
                             "screw driver ",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 129.71611,
@@ -57934,7 +57971,8 @@
                         "video_end_time": 471.4560286,
                         "video_start_frame": 13633,
                         "video_end_frame": 14144,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 19.91235,
@@ -57944,7 +57982,8 @@
                         "video_end_time": 485.9270286,
                         "video_start_frame": 14098,
                         "video_end_frame": 14578,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 36.50302,
@@ -57954,7 +57993,8 @@
                         "video_end_time": 514.3250286,
                         "video_start_frame": 14596,
                         "video_end_frame": 15430,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 71.57926,
@@ -57964,7 +58004,8 @@
                         "video_end_time": 524.2510286,
                         "video_start_frame": 15648,
                         "video_end_frame": 15728,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 74.23043,
@@ -57974,7 +58015,8 @@
                         "video_end_time": 529.0910286,
                         "video_start_frame": 15728,
                         "video_end_frame": 15873,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 90.68884,
@@ -57984,7 +58026,8 @@
                         "video_end_time": 588.5160286,
                         "video_start_frame": 16222,
                         "video_end_frame": 17656,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 145.30763,
@@ -58518,7 +58561,8 @@
                             "the wipe",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 420.715,
@@ -58538,7 +58582,8 @@
                             "the air blower",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 436.98163,
@@ -58558,7 +58603,8 @@
                             "the tissue paper",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 450.34968,
@@ -58580,7 +58626,8 @@
                             "[verb_not_applicable]",
                             "I last touch on the table",
                             "touch"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "c6be4c84-f615-4537-8cc9-6bfaa1dfcabf"
@@ -61479,7 +61526,8 @@
                         "video_end_time": 98.0,
                         "video_start_frame": 2904,
                         "video_end_frame": 2940,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             }
@@ -63629,7 +63677,8 @@
                         "video_end_time": 919.8926486,
                         "video_start_frame": 27516,
                         "video_end_frame": 27597,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 474.60131,
@@ -63639,7 +63688,8 @@
                         "video_end_time": 930.0210286,
                         "video_start_frame": 27739,
                         "video_end_frame": 27901,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -63654,7 +63704,8 @@
                         "video_end_time": 920.2799586,
                         "video_start_frame": 27521,
                         "video_end_frame": 27609,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 429.18728,
@@ -63699,7 +63750,8 @@
                         "video_end_time": 919.0210286,
                         "video_start_frame": 27503,
                         "video_end_frame": 27571,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -72114,7 +72166,8 @@
                             "[verb_not_applicable]",
                             " I opened It",
                             "open"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 131.11084,
@@ -72132,7 +72185,8 @@
                             "How many oven trays did I take from the trolley ? ",
                             "oven trays did I take from the trolley",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 141.60341,
@@ -72150,7 +72204,8 @@
                             "What did I put in the dough ? ",
                             " the dough ",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 159.50414,
@@ -72168,7 +72223,8 @@
                             "Did I return the food pan to the cupboard?",
                             "return the food pan to the cupboard",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 246.7914,
@@ -72186,7 +72242,8 @@
                             "What did I put in the dough mixer? ",
                             "the dough mixer",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 351.81719,
@@ -72204,7 +72261,8 @@
                             "How many oven tray did I put in the oven ? ",
                             "oven tray did I put in the oven",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 429.891,
@@ -72300,7 +72358,8 @@
                             "where did l put steel container",
                             "steel container",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 142.03179,
@@ -72318,7 +72377,8 @@
                             "what did l put in the dough",
                             "dough",
                             "dough"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 174.4587,
@@ -72336,7 +72396,8 @@
                             "what did l pour in the dough",
                             "dough",
                             "pour"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 241.02197,
@@ -72354,7 +72415,8 @@
                             "what did l pour in the dough mixer",
                             "dough mixer",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 308.89692,
@@ -72372,7 +72434,8 @@
                             "what did l cut in the tray",
                             "tray",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 346.56208,
@@ -72390,7 +72453,8 @@
                             "what did l put in the oven",
                             "oven",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 446.04961,
@@ -75866,7 +75930,8 @@
                         "video_end_time": 238.61020193333334,
                         "video_start_frame": 6887,
                         "video_end_frame": 7159,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 402.58186,
@@ -75891,7 +75956,8 @@
                         "video_end_time": 299.4583619333334,
                         "video_start_frame": 8979,
                         "video_end_frame": 8984,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 418.08393,
@@ -81066,7 +81132,8 @@
                         "video_end_time": 359.91922,
                         "video_start_frame": 10182,
                         "video_end_frame": 10798,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 181.31442,
@@ -81076,7 +81143,8 @@
                         "video_end_time": 505.58724,
                         "video_start_frame": 10839,
                         "video_end_frame": 15168,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     }
                 ]
             },
@@ -81091,7 +81159,8 @@
                         "video_end_time": 337.074,
                         "video_start_frame": 9890,
                         "video_end_frame": 10112,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 329.16918,
@@ -81101,7 +81170,8 @@
                         "video_end_time": 564.441,
                         "video_start_frame": 15275,
                         "video_end_frame": 16933,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 384.92924,
@@ -81111,7 +81181,8 @@
                         "video_end_time": 564.9292399999999,
                         "video_start_frame": 16948,
                         "video_end_frame": 16948,
-                        "primary": false
+                        "primary": false,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 450.49372,
@@ -81136,7 +81207,8 @@
                         "video_end_time": 508.82696,
                         "video_start_frame": 15166,
                         "video_end_frame": 15265,
-                        "primary": true
+                        "primary": true,
+                        "overlap_ts": true
                     },
                     {
                         "start_time": 390.89532,
@@ -81264,7 +81336,8 @@
                             "Where did I put the glass cup?",
                             "Glass cup",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 416.14571,
@@ -81286,7 +81359,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 428.27041,
@@ -81308,7 +81382,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 469.65578,
@@ -81326,7 +81401,8 @@
                             "Where did I put the Kitchen towel?",
                             "Kitchen towel?",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "45b0b47e-42fd-4e7e-ba9f-5776095625da",
@@ -81426,7 +81502,8 @@
                             "Where was the white plate?",
                             "white plate",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 419.20132,
@@ -81448,7 +81525,8 @@
                             "[verb_not_applicable]",
                             "washed it",
                             "wash"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 469.3,
@@ -81466,7 +81544,8 @@
                             "Where did I put the green towel?",
                             "green towel",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 475.265,
@@ -81482,7 +81561,8 @@
                             "Objects: State of an object",
                             "Did I close the tap?",
                             ""
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "eb3cd6c8-3f77-4134-a95f-5c1d8e7cbe83",
@@ -82962,7 +83042,8 @@
                             "How many tools did I pick from the red tool box?",
                             "Tools",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 103.46128,
@@ -82980,7 +83061,8 @@
                             "What did I put in the Blue bag?",
                             "Blue bag",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 316.72763,
@@ -83107,7 +83189,8 @@
                         "raw_tags": [
                             "Objects: What X did I Y?",
                             "Which tool did I scoop saw dust from saw with?"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 114.72982,
@@ -83125,7 +83208,8 @@
                             "Where did I put the blue bag?",
                             "Blue bag",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 316.271,
@@ -84511,7 +84595,8 @@
                             "[verb_not_applicable]",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "02f41ba1-1675-48f4-9171-fed3acbf87b6"
@@ -84644,7 +84729,8 @@
                             "[verb_not_applicable]",
                             "carry",
                             "carry"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 471.12823,
@@ -84662,7 +84748,8 @@
                             "Where is my phone?",
                             "phone",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 473.64545,
@@ -84680,7 +84767,8 @@
                             "Where is the scooter?",
                             "scooter",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "b044881c-cf83-4d66-99ed-0e9286f3d2c9"
@@ -87288,7 +87376,8 @@
                             "How many cans of spray are on the the rack? ",
                             "cans of spray are on the the rack",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "8534186a-c784-42cf-9a90-058b50d93086"
@@ -87417,7 +87506,8 @@
                             "Query Text:Where is my phone?",
                             "X Text (Optional):phone",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 453.264,
@@ -87439,7 +87529,8 @@
                             "X Verb (Optional):[verb_not_applicable]",
                             "Y Text (Optional):I picked it",
                             "Y Verb (Optional):pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 453.28749,
@@ -87457,7 +87548,8 @@
                             "Query Text:Where did I last see the silver spray cans?",
                             "X Text (Optional):silver spray cans",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "e62598c4-8392-4323-8fe0-8e2e26d1e998"
@@ -88638,7 +88730,8 @@
                             "the glue gun",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 134.74505,
@@ -88660,7 +88753,8 @@
                             "[verb_not_applicable]",
                             " I used it first",
                             "use"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 182.31025,
@@ -88682,7 +88776,8 @@
                             "[verb_not_applicable]",
                             "pick from the floor",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 363.95846,
@@ -88831,7 +88926,8 @@
                             "[verb_not_applicable]",
                             "picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 175.0,
@@ -88849,7 +88945,8 @@
                             "where did I put the nails?",
                             "nails",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 220.0,
@@ -88867,7 +88964,8 @@
                             "what did I fix in the wood?",
                             "wood",
                             "fix"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "f0f5dfd7-4112-4443-b34d-941a4c80e6e1"
@@ -90778,7 +90876,8 @@
                             "[verb_not_applicable]",
                             "the bucket I picked from the ground",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 90.32871,
@@ -90798,7 +90897,8 @@
                             "the tool box",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 101.48415,
@@ -90818,7 +90918,8 @@
                             "the wall",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 140.04737,
@@ -90840,7 +90941,8 @@
                             "[verb_not_applicable]",
                             "I climbed to the top of the building",
                             "climb"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 317.98506,
@@ -90945,7 +91047,8 @@
                             "Where did I put the drilling machine?",
                             "drilling machine",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 30.90254,
@@ -90963,7 +91066,8 @@
                             "Where was the ball?",
                             "ball",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 70.07119,
@@ -90981,7 +91085,8 @@
                             "In what location did I see the bottle?",
                             "bottle",
                             "see"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "c2ee1032-d745-4ed2-83c7-cacb91dff6d5"
@@ -98067,7 +98172,8 @@
                             "take",
                             "did I take first",
                             "take"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 160.0,
@@ -98089,7 +98195,8 @@
                             "take",
                             "did I first take",
                             "take"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 243.0,
@@ -98222,7 +98329,8 @@
                             "What did i put into jug",
                             "jug",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 109.41977,
@@ -98240,7 +98348,8 @@
                             "In what location did I see the calendar",
                             "calendar ",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 133.98017,
@@ -98262,7 +98371,8 @@
                             "[verb_not_applicable]",
                             "I weighed the dough",
                             "weigh"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 292.59493,
@@ -101829,7 +101939,8 @@
                             "[verb_not_applicable]",
                             "I took it",
                             "take"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 364.0,
@@ -101851,7 +101962,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 371.0,
@@ -101873,7 +101985,8 @@
                             "[verb_not_applicable]",
                             "I took it",
                             "take"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 472.0,
@@ -101895,7 +102008,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "80def9fa-3193-4c91-996c-f3afdae123e9"
@@ -109084,7 +109198,8 @@
                             "What did I put in the jug",
                             "jug",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 65.564,
@@ -109106,7 +109221,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 124.95889,
@@ -109124,7 +109240,8 @@
                             "How many pieces of dough did I put in the oven?",
                             "pieces of dough did I put in the oven",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 180.177,
@@ -109146,7 +109263,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 249.31601,
@@ -109164,7 +109282,8 @@
                             "Where did I put the pieces of rolled dough",
                             "pieces of rolled dough",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 333.76748,
@@ -109263,7 +109382,8 @@
                             "Where did I put the jug of water",
                             "the jug of water ",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 67.27012,
@@ -109281,7 +109401,8 @@
                             "How many trays of doughs did I put first in the oven ",
                             "trays of doughs did I put  in the oven ",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 208.00287,
@@ -109299,7 +109420,8 @@
                             "Where did I put the dough ",
                             "the dough",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 237.82891,
@@ -111513,7 +111635,8 @@
                             null,
                             null,
                             "Answer (Optional):2"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 54.22762,
@@ -111535,7 +111658,8 @@
                             "X Verb (Optional):[verb_not_applicable]",
                             "Y Text (Optional):I picked it up",
                             "Y Verb (Optional):pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 60.89693,
@@ -111557,7 +111681,8 @@
                             "X Verb (Optional):[verb_not_applicable]",
                             "Y Text (Optional):I tighten with the spanner",
                             "Y Verb (Optional):tighten"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 115.251,
@@ -111581,7 +111706,8 @@
                             null,
                             null,
                             "Answer (Optional):on the table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 190.71915,
@@ -111603,7 +111729,8 @@
                             "X Verb (Optional):[verb_not_applicable]",
                             "Y Text (Optional):I inflate with the tyre inflator last",
                             "Y Verb (Optional):[verb_not_in_list]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 200.62193,
@@ -111621,7 +111748,8 @@
                             "Query Text:Where did I put the tyre inflator?",
                             "X Text (Optional):tyre inflator",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 299.24059,
@@ -111696,7 +111824,8 @@
                             "X Verb (Optional):[verb_not_applicable]",
                             "Y Text (Optional):I picked it",
                             "Y Verb (Optional):pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 115.733,
@@ -111720,7 +111849,8 @@
                             null,
                             null,
                             "Answer (Optional):on the workbench"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 152.40507,
@@ -111744,7 +111874,8 @@
                             null,
                             null,
                             "Answer (Optional):on the table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 183.19599,
@@ -111762,7 +111893,8 @@
                             "Query Text:In what location did I see the nose mask? ",
                             "X Text (Optional):the nose mask",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 200.33241,
@@ -111780,7 +111912,8 @@
                             "Query Text:Where did I put the tyre inflator? ",
                             "X Text (Optional):the tyre inflator",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 262.95734,
@@ -111798,7 +111931,8 @@
                             "Query Text:In what location did I see the bicycle pump? ",
                             "X Text (Optional):the bicycle pump",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 295.57107,
@@ -115670,7 +115804,8 @@
                             "Y Text (Optional):I picked it up",
                             "Y Verb (Optional):pick",
                             "Answer (Optional):on the work table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 87.58937,
@@ -115688,7 +115823,8 @@
                             "Query Text:What did I put in the table clamp",
                             "X Text (Optional):the table clamp",
                             "X Verb (Optional):[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 140.93802,
@@ -115712,7 +115848,8 @@
                             "Y Text (Optional):I picked it up",
                             "Y Verb (Optional):pick",
                             "Answer (Optional):in a carton on the table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 206.75142,
@@ -117648,7 +117785,8 @@
                             "[verb_not_applicable]",
                             "I removed it",
                             "remove"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 94.06872,
@@ -117666,7 +117804,8 @@
                             "How many screws did I unscrew?",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 215.66764,
@@ -117688,7 +117827,8 @@
                             "[verb_not_applicable]",
                             "I pull out",
                             "pull"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 315.86292,
@@ -117777,7 +117917,8 @@
                             "Where was my spanner?",
                             "spanner",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 211.80921,
@@ -117799,7 +117940,8 @@
                             "[verb_not_applicable]",
                             "I picked it",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 314.79101,
@@ -121499,7 +121641,8 @@
                             "use",
                             null,
                             "tighten"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 240.0,
@@ -121521,7 +121664,8 @@
                             "pour",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 301.0,
@@ -121543,7 +121687,8 @@
                             "put",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 363.0,
@@ -121565,7 +121710,8 @@
                             "pick",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 435.0,
@@ -121587,7 +121733,8 @@
                             "fix",
                             null,
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a"
@@ -121614,7 +121761,8 @@
                             "[verb_not_applicable]",
                             " drop on the table",
                             "drop"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 303.43031,
@@ -121634,7 +121782,8 @@
                             "the table",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 305.69457,
@@ -121656,7 +121805,8 @@
                             "[verb_not_applicable]",
                             "drop into the green paint bucket",
                             "drop"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 344.29953,
@@ -121676,7 +121826,8 @@
                             "the black motorcycle's seat",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 362.24928,
@@ -121696,7 +121847,8 @@
                             "the scissors",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 369.36043,
@@ -121716,7 +121868,8 @@
                             "the key to the second motorcycle",
                             "[verb_not_applicable]",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 370.29484,
@@ -121738,7 +121891,8 @@
                             "[verb_not_applicable]",
                             " the chain hung across the workshop entrance",
                             "hang"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 479.04248,
@@ -123938,7 +124092,8 @@
                             "[verb_not_applicable]",
                             "drop ",
                             "drop"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 87.11069,
@@ -123960,7 +124115,8 @@
                             "[verb_not_applicable]",
                             "pick",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 121.14253,
@@ -123982,7 +124138,8 @@
                             "[verb_not_applicable]",
                             "pick",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 125.93855,
@@ -124004,7 +124161,8 @@
                             "[verb_not_applicable]",
                             "unscrewed a nut ",
                             "unscrew"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 163.43712,
@@ -124026,7 +124184,8 @@
                             "[verb_not_applicable]",
                             "pick from the table ",
                             "pick"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 293.64707,
@@ -124107,7 +124266,8 @@
                             "color",
                             "[verb_not_applicable]",
                             "box on a table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 289.73483,
@@ -128238,7 +128398,8 @@
                             "Black tape",
                             "[verb_not_applicable]",
                             "I "
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 0.55084,
@@ -128256,7 +128417,8 @@
                             "How many pencils did i see?",
                             "Pencils",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 37.59712,
@@ -128274,7 +128436,8 @@
                             "How many toolboxes did i see?",
                             "Toolboxes",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 47.47331,
@@ -128455,7 +128618,8 @@
                             "spirit level",
                             "[verb_not_applicable]",
                             "was"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 283.24555,
@@ -128477,7 +128641,8 @@
                             "use",
                             null,
                             "use"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 443.1891,
@@ -128495,7 +128660,8 @@
                             "Where did I put the black tape?",
                             "black tape",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "ba818067-7fe5-4acc-808f-06860267447b"
@@ -128594,7 +128760,8 @@
                             "How many markers did i pick?",
                             "Markers",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 232.31656,
@@ -128612,7 +128779,8 @@
                             "How many plastic clips did i pick?",
                             "Plastic clips",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 275.68612,
@@ -128630,7 +128798,8 @@
                             "How many power boxes did i see?",
                             "Power boxes",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 366.95237,
@@ -128652,7 +128821,8 @@
                             "[verb_not_applicable]",
                             "before i took it",
                             "take"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "5f0ecdce-5941-442c-8f36-18d000ba2b7a"
@@ -129845,7 +130015,8 @@
                             null,
                             null,
                             "Answer (Optional):on the table"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 308.35831,
@@ -129869,7 +130040,8 @@
                             "Y Text (Optional):I spray with the lube",
                             "Y Verb (Optional):spray",
                             "Answer (Optional):the bicycle chain area"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "e8bfe9a8-82df-4a82-a78e-436def36c259",
@@ -129951,7 +130123,8 @@
                             "Where did I put the red spray can",
                             "the red spray can",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 306.4383,
@@ -129969,7 +130142,8 @@
                             "Who did I interact with when I last turned the bicycle pedal",
                             "last turned the bicycle pedal",
                             "turn"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 338.15288,
@@ -129987,7 +130161,8 @@
                             "Where did I put the spanner",
                             "the spanner",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "2fd2bb1b-f94e-420f-9871-a578bdebea3a",
@@ -132095,7 +132270,8 @@
                             "How many dough portions did I cut?",
                             "dough portions",
                             "[verb_not_applicable]"
-                        ]
+                        ],
+                        "overlap_ts": true
                     }
                 ],
                 "annotation_uid": "4addc56a-6237-4bc3-a4a3-c462d2e7e3bc",
@@ -142803,7 +142979,8 @@
                             "Where did I put lettuce?",
                             "Lettuce",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 38.53007,
@@ -142821,7 +142998,8 @@
                             "What did I  put in the rack?",
                             "Rack",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 165.15276,
@@ -142839,7 +143017,8 @@
                             "What did I put carrier bags?",
                             "carrier bag",
                             "put"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 252.00544,
@@ -142957,7 +143136,8 @@
                             "the vegetable I carried from the bag",
                             "carry",
                             "empty"
-                        ]
+                        ],
+                        "overlap_ts": true
                     },
                     {
                         "clip_start_sec": 367.95673,

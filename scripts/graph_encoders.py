@@ -49,16 +49,18 @@ def graph_txt_to_nx(graph_txt):
     return graph
 
 
-def triplet_encoder(G):
-    output = "The triplets of G are: \n"
+def triplet_encoder(G, index, pre, pnr, post):
+    output = f"G({index}):\n"
     for i, j in G.edges():
         output += f"({i}, {G[i][j]["attr"]}, {j}),\n"
-    return output.strip()[:-1]
+    output += f"(PRE frame={pre}, PNR frame={pnr}, POST frame={post})\n"
+    return output.strip()
 
 
 def incident_encoder(G):
+    output = f"G({index}):\n"
     nodes = list(G.nodes())
-    output = f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"
+    output += f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"
 
     # first list CW connections
     for node in nodes:
@@ -66,4 +68,5 @@ def incident_encoder(G):
             adjs = [f"{neigh} ({G[node][neigh]['attr']})" for neigh in G.adj[node]]
             output += f"{node} is connected to {', '.join(adjs)}.\n"
 
+    output += f"(PRE frame={pre}, PNR frame={pnr}, POST frame={post})"
     return output

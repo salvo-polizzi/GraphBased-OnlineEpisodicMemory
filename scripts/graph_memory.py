@@ -1,5 +1,6 @@
 import json
 import csv
+import networkx as nx
 
 BENCHMARK_PATH = "../benchmark.json"
 
@@ -37,7 +38,6 @@ def create_graph_memory(benchmark):
 
     print("file graphs.csv written")
     print("lines with no CW: " + str(count_not_cw))
-
 
 def main():
     # load graphs from benchmark

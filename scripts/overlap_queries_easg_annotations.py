@@ -1,7 +1,7 @@
 import json
 
-EGO4D_PATH = "ego4d_data/v2/annotations"
-EASG_PATH = "EASG"
+EGO4D_PATH = "../ego4d_data/v2/annotations"
+EASG_PATH = "../EASG"
 
 
 def filter_video_uids_duplicates(video_uids, data_name):
@@ -23,15 +23,31 @@ def filter_video_uids_duplicates(video_uids, data_name):
     if init_len > len(video_uids):
         print("filtered " + data_name + ": " + str(len(video_uids)))
 
+def get_range_ts_easg(video_uids, easg_data):
+    easg_range = {}
+    for uid in video_uids:
+        for item in easg_data:
+            if easg_data[item]["video_uid"] == uid:
+                min_ts = easg_data[item]["graphs"][0]["pre"]
+                max_ts = easg_data[item]["graphs"][-1]["post"]
+                easg_range[uid] = {
+                    "min_ts": min_ts,
+                    "max_ts": max_ts
+                }
+                break
+    return easg_range
 
 def get_num_queries_from_overlap_uids(
     videos,
     overlap_video_uids,
+    easg_data,
     data_name,
     is_nlq=False,
     show_num_queries_per_video=False,
 ):
     num_queries = 0
+    num_queries_ts = 0
+    easg_video_ts = get_range_ts_easg(overlap_video_uids, easg_data)
     for video_uid in overlap_video_uids:
         for video in videos:
             if video["video_uid"] == video_uid:
@@ -41,15 +57,30 @@ def get_num_queries_from_overlap_uids(
                         if not is_nlq:
                             num_queries += len(annotation["labels"])
                             num_queries_video += len(annotation["labels"])
+                            for label in annotation["labels"]:
+                                min_ts = easg_video_ts[video_uid]["min_ts"]
+                                max_ts = easg_video_ts[video_uid]["max_ts"]
+                                start_frame = label["video_start_frame"]
+                                end_frame = label["video_end_frame"]
+                                if min_ts <= start_frame <= max_ts and min_ts <= end_frame <= max_ts:
+                                    num_queries_ts += 1
                         else:
                             num_queries += len(annotation["language_queries"])
                             num_queries_video += len(annotation["language_queries"])
+                            for query_item in annotation["language_queries"]:
+                                min_ts = easg_video_ts[video_uid]["min_ts"]
+                                max_ts = easg_video_ts[video_uid]["max_ts"]
+                                start_frame = query_item["video_start_frame"]
+                                end_frame = query_item["video_end_frame"]
+                                if min_ts <= start_frame <= max_ts and min_ts <= end_frame <= max_ts:
+                                    num_queries_ts += 1
                 if show_num_queries_per_video:
                     print(
                         "uid: " + str(video_uid) + ", queries: " + str(num_query_video)
                     )
                 break
-    print("total overlap queries " + data_name + ": " + str(num_queries))
+    print("overlap queries (video) " + data_name + ": " + str(num_queries))
+    print("overlap queries (timestamps) " + data_name + ": " + str(num_queries_ts))
 
 
 def get_overlap_video_uids(queries_uids, easg_uids, print_list=False):
@@ -61,7 +92,7 @@ def get_overlap_video_uids(queries_uids, easg_uids, print_list=False):
                 num_overlap += 1
                 list_overlap.append(query_video_uid)
                 break
-    print("total overlap: " + str(num_overlap))
+    print("total videos overlap: " + str(num_overlap))
     if print_list:
         print("list: " + str(list_overlap))
     return list_overlap
@@ -69,6 +100,7 @@ def get_overlap_video_uids(queries_uids, easg_uids, print_list=False):
 
 def create_json_benchmark(video_uids_overlap, easg_graphs, mq_videos, nlq_videos):
     benchmark = {}
+    easg_video_ts = get_range_ts_easg(video_uids_overlap, easg_graphs)    
     for uid in video_uids_overlap:
         item_to_annotate = ""
         for item in easg_graphs:
@@ -81,17 +113,39 @@ def create_json_benchmark(video_uids_overlap, easg_graphs, mq_videos, nlq_videos
             if video["video_uid"] == uid:
                 for clip in video["clips"]:
                     mq_annotations += clip["annotations"]
-                benchmark[item_to_annotate]["mq_annotations"] = mq_annotations
+                for annotation in mq_annotations:
+                    for label in annotation["labels"]:
+                        min_ts = easg_video_ts[uid]["min_ts"]
+                        max_ts = easg_video_ts[uid]["max_ts"]
+                        start_ts = label["video_start_frame"]
+                        end_ts = label["video_end_frame"]
+                        if min_ts <= start_ts <= max_ts and min_ts <= end_ts <= max_ts:
+                            label["overlap_ts"] = True
+                if len(mq_annotations) > 0:
+                    benchmark[item_to_annotate]["mq_annotations"] = mq_annotations
                 break
         for video in nlq_videos:
             nlq_annotations = []
             if video["video_uid"] == uid:
                 for clip in video["clips"]:
                     nlq_annotations += clip["annotations"]
-                benchmark[item_to_annotate]["nlq_annotations"] = nlq_annotations
+                for annotation in nlq_annotations:
+                    for query in annotation["language_queries"]:
+                        min_ts = easg_video_ts[uid]["min_ts"]
+                        max_ts = easg_video_ts[uid]["max_ts"]
+                        start_ts = query["video_start_frame"]
+                        end_ts = query["video_end_frame"]
+                        if min_ts <= start_ts <= max_ts and min_ts <= end_ts <= max_ts:
+                            query["overlap_ts"] = True
+                if len(nlq_annotations) > 0:
+                    benchmark[item_to_annotate]["nlq_annotations"] = nlq_annotations
                 break
     return benchmark
 
+def filter_benchmark(benchmark):
+    for item in benchmark:
+        if "mq_annotations" not in benchmark[item] and "nlq_annotations" not in benchmark[item]:
+            benchmark.pop(item)
 
 def main():
     # load moments annotations
@@ -138,22 +192,22 @@ def main():
     print("##########OVERLAP MQ#############")
     moment_overlaps_uids = get_overlap_video_uids(moments_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
-        moments_train_data["videos"], moment_overlaps_uids, "moments_train_data"
+        moments_train_data["videos"], moment_overlaps_uids, easg_data, "moments_train_data"
     )
     get_num_queries_from_overlap_uids(
-        moments_val_data["videos"], moment_overlaps_uids, "moments_val_data"
+        moments_val_data["videos"], moment_overlaps_uids, easg_data, "moments_val_data"
     )
-    get_num_queries_from_overlap_uids(moments_videos, moment_overlaps_uids, "moments")
+    get_num_queries_from_overlap_uids(moments_videos, moment_overlaps_uids, easg_data, "moments")
 
     print("##########OVERLAP NLQ############")
     nlq_overlaps_uids = get_overlap_video_uids(nlq_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
-        nlq_train_data["videos"], nlq_overlaps_uids, "nlq_train_data", is_nlq=True
+        nlq_train_data["videos"], nlq_overlaps_uids, easg_data, "nlq_train_data", is_nlq=True
     )
     get_num_queries_from_overlap_uids(
-        nlq_val_data["videos"], nlq_overlaps_uids, "nlq_val_data", is_nlq=True
+        nlq_val_data["videos"], nlq_overlaps_uids, easg_data, "nlq_val_data", is_nlq=True
     )
-    get_num_queries_from_overlap_uids(nlq_videos, nlq_overlaps_uids, "nlq", is_nlq=True)
+    get_num_queries_from_overlap_uids(nlq_videos, nlq_overlaps_uids, easg_data, "nlq", is_nlq=True)
 
     # creating benchmark
     total_overlaps_uids = moment_overlaps_uids + nlq_overlaps_uids
