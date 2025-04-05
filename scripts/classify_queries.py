@@ -7,10 +7,11 @@ def get_queries_to_classify(benchmark):
     queries = []
     for item in benchmark:
         if "nlq_annotations" in benchmark[item]:
+            video_uid = benchmark[item]["video_uid"]
             for annotation in benchmark[item]["nlq_annotations"]:
                 for query_item in annotation["language_queries"]:
                     if "overlap_ts" in query_item:
-                        queries.append(query_item["query"])
+                        queries.append((query_item["query"], video_uid))
     return queries
 
 def classify_queries(queries, candidate_labels=None):
@@ -37,7 +38,7 @@ def classify_queries(queries, candidate_labels=None):
     results = []
     for query in queries:
         # Get classification result
-        result = classifier(query, candidate_labels)
+        result = classifier(query[0], candidate_labels)
         
         # Determine the most likely category
         top_category = result['labels'][0]
@@ -45,10 +46,11 @@ def classify_queries(queries, candidate_labels=None):
         
         # Create a more readable result structure
         classification = {
-            'query': query,
+            'query': query[0],
             'classification': 'Type 1 (what I observed)' if top_category == candidate_labels[0] else 'Type 2 (what I did)',
             'confidence': top_score,
-            'detailed_scores': dict(zip(result['labels'], result['scores']))
+            'detailed_scores': dict(zip(result['labels'], result['scores'])),
+            'video_uid': query[1]
         }
         
         results.append(classification)

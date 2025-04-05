@@ -6,7 +6,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7721201777458191,
             "question about what I did": 0.22787980735301971
-        }
+        },
+        "video_uid": "8e23dc43-7025-4548-a2bd-0f7d85631602"
     },
     {
         "query": "where was the wire before i held it?",
@@ -15,7 +16,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6363955140113831,
             "question about what I did": 0.36360445618629456
-        }
+        },
+        "video_uid": "2ca764bf-10d3-4a76-8ec2-e7eec63c6e34"
     },
     {
         "query": "Where did I put the tester?",
@@ -24,7 +26,8 @@
         "detailed_scores": {
             "question about what I did": 0.693365216255188,
             "question about what I observed": 0.3066348135471344
-        }
+        },
+        "video_uid": "2ca764bf-10d3-4a76-8ec2-e7eec63c6e34"
     },
     {
         "query": "What cabinet did I open?",
@@ -33,7 +36,8 @@
         "detailed_scores": {
             "question about what I did": 0.7861400246620178,
             "question about what I observed": 0.21385999023914337
-        }
+        },
+        "video_uid": "2ca764bf-10d3-4a76-8ec2-e7eec63c6e34"
     },
     {
         "query": "Where was the fan?",
@@ -42,7 +46,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8856307864189148,
             "question about what I did": 0.1143692210316658
-        }
+        },
+        "video_uid": "70c8bd4f-bfe1-4fb5-82ad-7d763cc28935"
     },
     {
         "query": "What did i put in the screw driver ?",
@@ -51,7 +56,8 @@
         "detailed_scores": {
             "question about what I did": 0.9026856422424316,
             "question about what I observed": 0.09731435775756836
-        }
+        },
+        "video_uid": "70c8bd4f-bfe1-4fb5-82ad-7d763cc28935"
     },
     {
         "query": "What did I pour on the wipe?",
@@ -60,7 +66,8 @@
         "detailed_scores": {
             "question about what I did": 0.8264502286911011,
             "question about what I observed": 0.17354974150657654
-        }
+        },
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922"
     },
     {
         "query": "In what location did I last see the air blower?",
@@ -69,7 +76,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8008415102958679,
             "question about what I did": 0.1991584300994873
-        }
+        },
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922"
     },
     {
         "query": "In what location did I last see the tissue paper?",
@@ -78,7 +86,8 @@
         "detailed_scores": {
             "question about what I observed": 0.801453709602356,
             "question about what I did": 0.19854632019996643
-        }
+        },
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922"
     },
     {
         "query": "What object did I last touch on the table?",
@@ -87,7 +96,8 @@
         "detailed_scores": {
             "question about what I did": 0.8405292630195618,
             "question about what I observed": 0.15947078168392181
-        }
+        },
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922"
     },
     {
         "query": "Where is the lid after I opened It ? ",
@@ -96,7 +106,8 @@
         "detailed_scores": {
             "question about what I did": 0.5963658094406128,
             "question about what I observed": 0.4036342203617096
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "How many oven trays did I take from the trolley ? ",
@@ -105,7 +116,8 @@
         "detailed_scores": {
             "question about what I did": 0.7372488379478455,
             "question about what I observed": 0.2627512216567993
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "What did I put in the dough ? ",
@@ -114,7 +126,8 @@
         "detailed_scores": {
             "question about what I did": 0.9126612544059753,
             "question about what I observed": 0.08733877539634705
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "Did I return the food pan to the cupboard?",
@@ -123,7 +136,8 @@
         "detailed_scores": {
             "question about what I did": 0.6476133465766907,
             "question about what I observed": 0.3523866534233093
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "What did I put in the dough mixer? ",
@@ -132,7 +146,8 @@
         "detailed_scores": {
             "question about what I did": 0.8811010122299194,
             "question about what I observed": 0.11889898777008057
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "How many oven tray did I put in the oven ? ",
@@ -141,7 +156,8 @@
         "detailed_scores": {
             "question about what I did": 0.8039680123329163,
             "question about what I observed": 0.19603198766708374
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "where did l put steel container",
@@ -150,7 +166,8 @@
         "detailed_scores": {
             "question about what I did": 0.7402322292327881,
             "question about what I observed": 0.2597678005695343
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "what did l put in the dough",
@@ -159,7 +176,8 @@
         "detailed_scores": {
             "question about what I did": 0.8441659808158875,
             "question about what I observed": 0.15583401918411255
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "what did l pour in the dough",
@@ -168,7 +186,8 @@
         "detailed_scores": {
             "question about what I did": 0.7491441965103149,
             "question about what I observed": 0.25085583329200745
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "what did l pour in the dough mixer",
@@ -177,7 +196,8 @@
         "detailed_scores": {
             "question about what I did": 0.6880744099617004,
             "question about what I observed": 0.31192561984062195
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "what did l cut in the tray",
@@ -186,7 +206,8 @@
         "detailed_scores": {
             "question about what I did": 0.6301020383834839,
             "question about what I observed": 0.3698979914188385
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "what did l put in the oven",
@@ -195,7 +216,8 @@
         "detailed_scores": {
             "question about what I did": 0.8627995848655701,
             "question about what I observed": 0.13720044493675232
-        }
+        },
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b"
     },
     {
         "query": "Where did I put the glass cup?",
@@ -204,7 +226,8 @@
         "detailed_scores": {
             "question about what I did": 0.7406126260757446,
             "question about what I observed": 0.259387344121933
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where was the Kitchen towel before I picked it?",
@@ -213,7 +236,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6130945086479187,
             "question about what I did": 0.3869054615497589
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where was the soap I picked it?",
@@ -222,7 +246,8 @@
         "detailed_scores": {
             "question about what I did": 0.5952087640762329,
             "question about what I observed": 0.4047912657260895
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where did I put the Kitchen towel?",
@@ -231,7 +256,8 @@
         "detailed_scores": {
             "question about what I did": 0.727517306804657,
             "question about what I observed": 0.27248266339302063
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where was the white plate?",
@@ -240,7 +266,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8329471349716187,
             "question about what I did": 0.16705286502838135
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where was the towel before I washed it?",
@@ -249,7 +276,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5379802584648132,
             "question about what I did": 0.46201980113983154
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Where did I put the green towel?",
@@ -258,7 +286,8 @@
         "detailed_scores": {
             "question about what I did": 0.7341746687889099,
             "question about what I observed": 0.26582539081573486
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "Did I close the tap?",
@@ -267,7 +296,8 @@
         "detailed_scores": {
             "question about what I did": 0.7634917497634888,
             "question about what I observed": 0.23650822043418884
-        }
+        },
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b"
     },
     {
         "query": "How many tools did I pick from the red tool box?",
@@ -276,7 +306,8 @@
         "detailed_scores": {
             "question about what I did": 0.8339424729347229,
             "question about what I observed": 0.1660575419664383
-        }
+        },
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab"
     },
     {
         "query": "What did I put in the Blue bag?",
@@ -285,7 +316,8 @@
         "detailed_scores": {
             "question about what I did": 0.9302224516868591,
             "question about what I observed": 0.06977757066488266
-        }
+        },
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab"
     },
     {
         "query": "Which tool did I scoop saw dust from saw with?",
@@ -294,7 +326,8 @@
         "detailed_scores": {
             "question about what I did": 0.7217937707901001,
             "question about what I observed": 0.2782062590122223
-        }
+        },
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab"
     },
     {
         "query": "Where did I put the blue bag?",
@@ -303,7 +336,8 @@
         "detailed_scores": {
             "question about what I did": 0.774313747882843,
             "question about what I observed": 0.2256862372159958
-        }
+        },
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab"
     },
     {
         "query": "What did I put on the bicycle?",
@@ -312,7 +346,8 @@
         "detailed_scores": {
             "question about what I did": 0.9292395710945129,
             "question about what I observed": 0.07076039910316467
-        }
+        },
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d"
     },
     {
         "query": "What object did I carry? ",
@@ -321,16 +356,18 @@
         "detailed_scores": {
             "question about what I did": 0.8460342884063721,
             "question about what I observed": 0.1539657562971115
-        }
+        },
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d"
     },
     {
         "query": "Where is my phone?",
-        "classification": "Type 2 (what I did)",
+        "classification": "Type 2 (what I observed)",
         "confidence": 0.7487559914588928,
         "detailed_scores": {
             "question about what I did": 0.7487559914588928,
             "question about what I observed": 0.2512439787387848
-        }
+        },
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d"
     },
     {
         "query": "Where is the scooter?",
@@ -339,7 +376,8 @@
         "detailed_scores": {
             "question about what I observed": 0.625206470489502,
             "question about what I did": 0.37479349970817566
-        }
+        },
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d"
     },
     {
         "query": "How many cans of spray are on the the rack? ",
@@ -348,16 +386,18 @@
         "detailed_scores": {
             "question about what I observed": 0.8285133242607117,
             "question about what I did": 0.17148664593696594
-        }
+        },
+        "video_uid": "98dc31a1-edbb-42d6-8d1c-0b43fe6f9c28"
     },
     {
         "query": "Where is my phone?",
-        "classification": "Type 2 (what I did)",
+        "classification": "Type 2 (what I observed)",
         "confidence": 0.7487559914588928,
         "detailed_scores": {
             "question about what I did": 0.7487559914588928,
             "question about what I observed": 0.2512439787387848
-        }
+        },
+        "video_uid": "98dc31a1-edbb-42d6-8d1c-0b43fe6f9c28"
     },
     {
         "query": "Where was the round file before I picked it?",
@@ -366,7 +406,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5572877526283264,
             "question about what I did": 0.4427122473716736
-        }
+        },
+        "video_uid": "98dc31a1-edbb-42d6-8d1c-0b43fe6f9c28"
     },
     {
         "query": "Where did I last see the silver spray cans?",
@@ -375,7 +416,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7840027213096619,
             "question about what I did": 0.21599723398685455
-        }
+        },
+        "video_uid": "98dc31a1-edbb-42d6-8d1c-0b43fe6f9c28"
     },
     {
         "query": "What did I first pour on the glue gun?",
@@ -384,7 +426,8 @@
         "detailed_scores": {
             "question about what I did": 0.7862274050712585,
             "question about what I observed": 0.21377258002758026
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "Where was the spray can after I used it first?",
@@ -393,7 +436,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5999374985694885,
             "question about what I did": 0.4000624716281891
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "What object did I pick from the floor?",
@@ -402,7 +446,8 @@
         "detailed_scores": {
             "question about what I did": 0.6599230766296387,
             "question about what I observed": 0.34007692337036133
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "where was the lubricator before I picked it?",
@@ -411,7 +456,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6213560104370117,
             "question about what I did": 0.37864401936531067
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "where did I put the nails?",
@@ -420,7 +466,8 @@
         "detailed_scores": {
             "question about what I did": 0.8122555613517761,
             "question about what I observed": 0.1877443939447403
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "what did I fix in the wood?",
@@ -429,7 +476,8 @@
         "detailed_scores": {
             "question about what I did": 0.8213353753089905,
             "question about what I observed": 0.17866456508636475
-        }
+        },
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb"
     },
     {
         "query": "What color was the bucket I picked from the ground?",
@@ -438,7 +486,8 @@
         "detailed_scores": {
             "question about what I did": 0.5642904043197632,
             "question about what I observed": 0.4357096254825592
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "In what location did I last see the tool box?",
@@ -447,7 +496,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7935965061187744,
             "question about what I did": 0.20640350878238678
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "What did I pour on the wall?",
@@ -456,7 +506,8 @@
         "detailed_scores": {
             "question about what I did": 0.8280432820320129,
             "question about what I observed": 0.17195667326450348
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "Where was the dog before I climbed to the top of the building?",
@@ -465,7 +516,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5518932938575745,
             "question about what I did": 0.44810664653778076
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "Where did I put the drilling machine?",
@@ -474,7 +526,8 @@
         "detailed_scores": {
             "question about what I did": 0.7555557489395142,
             "question about what I observed": 0.24444428086280823
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "Where was the ball?",
@@ -483,7 +536,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8407915234565735,
             "question about what I did": 0.15920846164226532
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "In what location did I see the bottle?",
@@ -492,7 +546,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7666046023368835,
             "question about what I did": 0.23339545726776123
-        }
+        },
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db"
     },
     {
         "query": "What time did I take first the colorless jug?",
@@ -501,7 +556,8 @@
         "detailed_scores": {
             "question about what I did": 0.7220870852470398,
             "question about what I observed": 0.2779129445552826
-        }
+        },
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91"
     },
     {
         "query": "What time did I first take  the black tray?",
@@ -510,7 +566,8 @@
         "detailed_scores": {
             "question about what I did": 0.7175253629684448,
             "question about what I observed": 0.2824746370315552
-        }
+        },
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91"
     },
     {
         "query": "What did i put into jug",
@@ -519,7 +576,8 @@
         "detailed_scores": {
             "question about what I did": 0.8693410158157349,
             "question about what I observed": 0.13065898418426514
-        }
+        },
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91"
     },
     {
         "query": "In what location did I see the calendar",
@@ -528,7 +586,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6935328245162964,
             "question about what I did": 0.3064671456813812
-        }
+        },
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91"
     },
     {
         "query": "Where was the cutter before I weighed the dough",
@@ -537,7 +596,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5629385113716125,
             "question about what I did": 0.43706145882606506
-        }
+        },
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91"
     },
     {
         "query": "Where was the pack of brake pads before I took it?",
@@ -546,7 +606,8 @@
         "detailed_scores": {
             "question about what I observed": 0.560858964920044,
             "question about what I did": 0.43914100527763367
-        }
+        },
+        "video_uid": "3fc288bb-1082-4ec5-96a7-75bb61144b11"
     },
     {
         "query": "Where was the plumber wrench before I picked it? ",
@@ -555,16 +616,18 @@
         "detailed_scores": {
             "question about what I observed": 0.6075250506401062,
             "question about what I did": 0.3924749791622162
-        }
+        },
+        "video_uid": "3fc288bb-1082-4ec5-96a7-75bb61144b11"
     },
     {
         "query": "Where was the lug wrench before I took it?",
-        "classification": "Type 2 (what I did)",
+        "classification": "Type 2 (what I observed)",
         "confidence": 0.500674843788147,
         "detailed_scores": {
             "question about what I did": 0.500674843788147,
             "question about what I observed": 0.499325156211853
-        }
+        },
+        "video_uid": "3fc288bb-1082-4ec5-96a7-75bb61144b11"
     },
     {
         "query": "Where was the screwdriver before I picked it?",
@@ -573,7 +636,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5838742852210999,
             "question about what I did": 0.41612568497657776
-        }
+        },
+        "video_uid": "3fc288bb-1082-4ec5-96a7-75bb61144b11"
     },
     {
         "query": "What did I put in the jug",
@@ -582,7 +646,8 @@
         "detailed_scores": {
             "question about what I did": 0.9077804088592529,
             "question about what I observed": 0.09221961349248886
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "Where was the tray before I picked it?",
@@ -591,7 +656,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5887346267700195,
             "question about what I did": 0.41126540303230286
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "How many pieces of dough did I put in the oven?",
@@ -600,7 +666,8 @@
         "detailed_scores": {
             "question about what I did": 0.8570421934127808,
             "question about what I observed": 0.14295783638954163
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "Where was the container before I picked it?",
@@ -609,7 +676,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5170356631278992,
             "question about what I did": 0.48296430706977844
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "Where did I put the pieces of rolled dough",
@@ -618,7 +686,8 @@
         "detailed_scores": {
             "question about what I did": 0.7306082844734192,
             "question about what I observed": 0.2693917453289032
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "Where did I put the jug of water",
@@ -627,7 +696,8 @@
         "detailed_scores": {
             "question about what I did": 0.706053614616394,
             "question about what I observed": 0.29394635558128357
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "How many trays of doughs did I put first in the oven ",
@@ -636,7 +706,8 @@
         "detailed_scores": {
             "question about what I did": 0.722256064414978,
             "question about what I observed": 0.277743935585022
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "Where did I put the dough ",
@@ -645,7 +716,8 @@
         "detailed_scores": {
             "question about what I did": 0.7808918356895447,
             "question about what I observed": 0.21910813450813293
-        }
+        },
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d"
     },
     {
         "query": "How many bolts did I pick from the floor?",
@@ -654,7 +726,8 @@
         "detailed_scores": {
             "question about what I did": 0.6893610954284668,
             "question about what I observed": 0.3106389343738556
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where was the spanner before I picked it up?",
@@ -663,7 +736,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5984175801277161,
             "question about what I did": 0.4015824496746063
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "What bolts did I tighten with the spanner?",
@@ -672,7 +746,8 @@
         "detailed_scores": {
             "question about what I did": 0.7265103459358215,
             "question about what I observed": 0.2734896242618561
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where did I put the spanner?",
@@ -681,7 +756,8 @@
         "detailed_scores": {
             "question about what I did": 0.7855477929115295,
             "question about what I observed": 0.21445217728614807
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "What tyre did I inflate with the tyre inflator last?",
@@ -690,7 +766,8 @@
         "detailed_scores": {
             "question about what I did": 0.8108812570571899,
             "question about what I observed": 0.18911871314048767
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where did I put the tyre inflator?",
@@ -699,7 +776,8 @@
         "detailed_scores": {
             "question about what I did": 0.7841200828552246,
             "question about what I observed": 0.215879887342453
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where was the bicycle kickstand before I picked it?  ",
@@ -708,7 +786,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6477240324020386,
             "question about what I did": 0.35227593779563904
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "In what location did I see the phone? ",
@@ -717,7 +796,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7503039836883545,
             "question about what I did": 0.24969600141048431
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "In what location did I see the POS terminal? ",
@@ -726,7 +806,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7604874968528748,
             "question about what I did": 0.23951250314712524
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "In what location did I see the nose mask? ",
@@ -735,7 +816,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8026813864707947,
             "question about what I did": 0.19731859862804413
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where did I put the tyre inflator? ",
@@ -744,7 +826,8 @@
         "detailed_scores": {
             "question about what I did": 0.7714190483093262,
             "question about what I observed": 0.2285809963941574
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "In what location did I see the bicycle pump? ",
@@ -753,7 +836,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7959102988243103,
             "question about what I did": 0.20408974587917328
-        }
+        },
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca"
     },
     {
         "query": "Where was the spanner before I picked it up",
@@ -762,7 +846,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5703915357589722,
             "question about what I did": 0.42960843443870544
-        }
+        },
+        "video_uid": "e84c2ee8-0e6a-4d77-953d-00fb5afd76c4"
     },
     {
         "query": "What did I put in the table clamp",
@@ -771,7 +856,8 @@
         "detailed_scores": {
             "question about what I did": 0.8354272246360779,
             "question about what I observed": 0.16457277536392212
-        }
+        },
+        "video_uid": "e84c2ee8-0e6a-4d77-953d-00fb5afd76c4"
     },
     {
         "query": "Where was the test bulb before I picked it up",
@@ -780,7 +866,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5757030248641968,
             "question about what I did": 0.4242970049381256
-        }
+        },
+        "video_uid": "e84c2ee8-0e6a-4d77-953d-00fb5afd76c4"
     },
     {
         "query": "Where was the wheel before I removed it?",
@@ -789,7 +876,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5607097744941711,
             "question about what I did": 0.43929025530815125
-        }
+        },
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991"
     },
     {
         "query": "How many screws did I unscrew?",
@@ -798,7 +886,8 @@
         "detailed_scores": {
             "question about what I did": 0.7326937913894653,
             "question about what I observed": 0.26730620861053467
-        }
+        },
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991"
     },
     {
         "query": "What nail did I pull out?",
@@ -807,7 +896,8 @@
         "detailed_scores": {
             "question about what I did": 0.6704919338226318,
             "question about what I observed": 0.32950806617736816
-        }
+        },
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991"
     },
     {
         "query": "Where was my spanner?",
@@ -816,7 +906,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5202389359474182,
             "question about what I did": 0.47976112365722656
-        }
+        },
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991"
     },
     {
         "query": "Where was the cotton wool before I picked it?",
@@ -825,7 +916,8 @@
         "detailed_scores": {
             "question about what I observed": 0.562304675579071,
             "question about what I did": 0.43769535422325134
-        }
+        },
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991"
     },
     {
         "query": "Which tool did i use to tighten the screw?",
@@ -834,7 +926,8 @@
         "detailed_scores": {
             "question about what I did": 0.7605310082435608,
             "question about what I observed": 0.2394689917564392
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What did i pour on the paper towel?",
@@ -843,7 +936,8 @@
         "detailed_scores": {
             "question about what I did": 0.8062772154808044,
             "question about what I observed": 0.19372273981571198
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "Where did i put the greasing oil?",
@@ -852,7 +946,8 @@
         "detailed_scores": {
             "question about what I did": 0.7978138327598572,
             "question about what I observed": 0.20218616724014282
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "Which tool did i pick from the shelf",
@@ -861,7 +956,8 @@
         "detailed_scores": {
             "question about what I did": 0.7738320827484131,
             "question about what I observed": 0.22616787254810333
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What did i fix on the motorcycle?",
@@ -870,7 +966,8 @@
         "detailed_scores": {
             "question about what I did": 0.7466740608215332,
             "question about what I observed": 0.2533259689807892
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What object did I first drop on the table?",
@@ -879,7 +976,8 @@
         "detailed_scores": {
             "question about what I did": 0.6624211668968201,
             "question about what I observed": 0.33757880330085754
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What did I first pick-up from the table?",
@@ -888,7 +986,8 @@
         "detailed_scores": {
             "question about what I did": 0.5214247703552246,
             "question about what I observed": 0.4785752594470978
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What object did I first  drop into the green paint bucket?",
@@ -897,7 +996,8 @@
         "detailed_scores": {
             "question about what I did": 0.6986687183380127,
             "question about what I observed": 0.3013313114643097
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "In what location did I drop the black motorcycle's seat?",
@@ -906,7 +1006,8 @@
         "detailed_scores": {
             "question about what I did": 0.6395508050918579,
             "question about what I observed": 0.3604491949081421
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "Where was the scissors?",
@@ -915,7 +1016,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7526591420173645,
             "question about what I did": 0.2473408579826355
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "In what location did I pick the key to the second motorcycle?",
@@ -924,7 +1026,8 @@
         "detailed_scores": {
             "question about what I did": 0.6099703311920166,
             "question about what I observed": 0.3900296986103058
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What color was the chain hung across the workshop entrance?",
@@ -933,7 +1036,8 @@
         "detailed_scores": {
             "question about what I observed": 0.7862482070922852,
             "question about what I did": 0.21375177800655365
-        }
+        },
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4"
     },
     {
         "query": "What object did I drop on the table?",
@@ -942,7 +1046,8 @@
         "detailed_scores": {
             "question about what I did": 0.7017229795455933,
             "question about what I observed": 0.2982770502567291
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "What tool did I pick from a rack?",
@@ -951,7 +1056,8 @@
         "detailed_scores": {
             "question about what I did": 0.7737237811088562,
             "question about what I observed": 0.2262761890888214
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "What tool did I pick from ?",
@@ -960,7 +1066,8 @@
         "detailed_scores": {
             "question about what I did": 0.8350927233695984,
             "question about what I observed": 0.16490723192691803
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "Where was the plier before I unscrewed a nut?",
@@ -969,7 +1076,8 @@
         "detailed_scores": {
             "question about what I observed": 0.5016986131668091,
             "question about what I did": 0.49830132722854614
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "What tool did I pick from the table? ",
@@ -978,7 +1086,8 @@
         "detailed_scores": {
             "question about what I did": 0.7798154950141907,
             "question about what I observed": 0.22018451988697052
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "what color was the box on a table?",
@@ -987,7 +1096,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8799612522125244,
             "question about what I did": 0.12003877758979797
-        }
+        },
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060"
     },
     {
         "query": "Where was the black tape before i picked it?",
@@ -996,7 +1106,8 @@
         "detailed_scores": {
             "question about what I observed": 0.6188968420028687,
             "question about what I did": 0.38110315799713135
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "How many pencils did i see?",
@@ -1005,7 +1116,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8145943880081177,
             "question about what I did": 0.18540562689304352
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "How many toolboxes did i see?",
@@ -1014,7 +1126,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8556612730026245,
             "question about what I did": 0.1443386673927307
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "Where was the spirit level?",
@@ -1023,7 +1136,8 @@
         "detailed_scores": {
             "question about what I observed": 0.8264390826225281,
             "question about what I did": 0.17356088757514954
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "What drill did I use?",
@@ -1032,7 +1146,8 @@
         "detailed_scores": {
             "question about what I did": 0.9024066925048828,
             "question about what I observed": 0.0975932776927948
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "Where did I put the black tape?",
@@ -1041,7 +1156,8 @@
         "detailed_scores": {
             "question about what I did": 0.7779191136360168,
             "question about what I observed": 0.22208090126514435
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "How many markers did i pick?",
@@ -1050,7 +1166,8 @@
         "detailed_scores": {
             "question about what I did": 0.6477452516555786,
             "question about what I observed": 0.3522547483444214
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "How many plastic clips did i pick?",
@@ -1059,7 +1176,8 @@
         "detailed_scores": {
             "question about what I did": 0.6723204851150513,
             "question about what I observed": 0.3276795446872711
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "How many power boxes did i see?",
@@ -1068,7 +1186,8 @@
         "detailed_scores": {
             "question about what I observed": 0.82943195104599,
             "question about what I did": 0.17056810855865479
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "Where was the the scissors before i took it? ",
@@ -1077,7 +1196,8 @@
         "detailed_scores": {
             "question about what I observed": 0.572393536567688,
             "question about what I did": 0.4276064932346344
-        }
+        },
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6"
     },
     {
         "query": "Query Text:Where did I put the spanner?",
@@ -1086,7 +1206,8 @@
         "detailed_scores": {
             "question about what I did": 0.8027933835983276,
             "question about what I observed": 0.19720664620399475
-        }
+        },
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192"
     },
     {
         "query": "Query Text:What part of the bicycle did I spray with the lube?",
@@ -1095,7 +1216,8 @@
         "detailed_scores": {
             "question about what I did": 0.7595139145851135,
             "question about what I observed": 0.24048611521720886
-        }
+        },
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192"
     },
     {
         "query": "Where did I put the red spray can",
@@ -1104,7 +1226,8 @@
         "detailed_scores": {
             "question about what I did": 0.7457693219184875,
             "question about what I observed": 0.25423070788383484
-        }
+        },
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192"
     },
     {
         "query": "Who did I interact with when I last turned the bicycle pedal",
@@ -1113,7 +1236,8 @@
         "detailed_scores": {
             "question about what I did": 0.5353363156318665,
             "question about what I observed": 0.46466368436813354
-        }
+        },
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192"
     },
     {
         "query": "Where did I put the spanner",
@@ -1122,7 +1246,8 @@
         "detailed_scores": {
             "question about what I did": 0.7486065030097961,
             "question about what I observed": 0.25139349699020386
-        }
+        },
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192"
     },
     {
         "query": "How many dough portions did I cut?",
@@ -1131,7 +1256,8 @@
         "detailed_scores": {
             "question about what I did": 0.7979725003242493,
             "question about what I observed": 0.20202746987342834
-        }
+        },
+        "video_uid": "3534864b-2289-4aaf-b3ed-10eeeee7acd2"
     },
     {
         "query": "Where did I put lettuce?",
@@ -1140,7 +1266,8 @@
         "detailed_scores": {
             "question about what I did": 0.7920582890510559,
             "question about what I observed": 0.2079416811466217
-        }
+        },
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8"
     },
     {
         "query": "What did I  put in the rack?",
@@ -1149,7 +1276,8 @@
         "detailed_scores": {
             "question about what I did": 0.9241712689399719,
             "question about what I observed": 0.07582870870828629
-        }
+        },
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8"
     },
     {
         "query": "What did I put carrier bags?",
@@ -1158,7 +1286,8 @@
         "detailed_scores": {
             "question about what I did": 0.8991253972053528,
             "question about what I observed": 0.1008746549487114
-        }
+        },
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8"
     },
     {
         "query": "Where did I put the the vegetable I carried from the bag?",
@@ -1167,6 +1296,7 @@
         "detailed_scores": {
             "question about what I did": 0.7771809101104736,
             "question about what I observed": 0.22281907498836517
-        }
+        },
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8"
     }
 ]
