@@ -9,9 +9,10 @@ def get_queries_to_classify(benchmark):
         if "nlq_annotations" in benchmark[item]:
             video_uid = benchmark[item]["video_uid"]
             for annotation in benchmark[item]["nlq_annotations"]:
+                annotation_uid = annotation["annotation_uid"]
                 for query_item in annotation["language_queries"]:
                     if "overlap_ts" in query_item:
-                        queries.append((query_item["query"], video_uid))
+                        queries.append((query_item["query"], video_uid, annotation_uid))
     return queries
 
 def classify_queries(queries, candidate_labels=None):
@@ -50,7 +51,8 @@ def classify_queries(queries, candidate_labels=None):
             'classification': 'Type 1 (what I observed)' if top_category == candidate_labels[0] else 'Type 2 (what I did)',
             'confidence': top_score,
             'detailed_scores': dict(zip(result['labels'], result['scores'])),
-            'video_uid': query[1]
+            'video_uid': query[1],
+            'annotation_uid': query[2]
         }
         
         results.append(classification)
