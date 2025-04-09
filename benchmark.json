@@ -3361,7 +3361,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "6ed7cb3e-4f03-4830-a487-093aac84c8bd"
@@ -34359,7 +34360,8 @@
                             "held it",
                             "hold"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 427.0,
@@ -34485,7 +34487,8 @@
                             "tester",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 372.02546,
@@ -34508,7 +34511,8 @@
                             "did I open",
                             "open"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "d441578e-c373-4eda-9c67-2f7c698f6038"
@@ -51450,7 +51454,8 @@
                             "fan",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 61.72363,
@@ -51469,7 +51474,8 @@
                             "screw driver ",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 129.71611,
@@ -58562,7 +58568,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 420.715,
@@ -58583,7 +58590,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 436.98163,
@@ -58604,7 +58612,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 450.34968,
@@ -58627,7 +58636,8 @@
                             "I last touch on the table",
                             "touch"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "c6be4c84-f615-4537-8cc9-6bfaa1dfcabf"
@@ -72167,7 +72177,8 @@
                             " I opened It",
                             "open"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 131.11084,
@@ -72186,7 +72197,8 @@
                             "oven trays did I take from the trolley",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 141.60341,
@@ -72205,7 +72217,8 @@
                             " the dough ",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 159.50414,
@@ -72224,7 +72237,8 @@
                             "return the food pan to the cupboard",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 246.7914,
@@ -72243,7 +72257,8 @@
                             "the dough mixer",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 351.81719,
@@ -72262,7 +72277,8 @@
                             "oven tray did I put in the oven",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 429.891,
@@ -72359,7 +72375,8 @@
                             "steel container",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 142.03179,
@@ -72378,7 +72395,8 @@
                             "dough",
                             "dough"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 174.4587,
@@ -72397,7 +72415,8 @@
                             "dough",
                             "pour"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 241.02197,
@@ -72416,7 +72435,8 @@
                             "dough mixer",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 308.89692,
@@ -72435,7 +72455,8 @@
                             "tray",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 346.56208,
@@ -72454,7 +72475,8 @@
                             "oven",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 446.04961,
@@ -81337,7 +81359,8 @@
                             "Glass cup",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 416.14571,
@@ -81360,7 +81383,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 428.27041,
@@ -81383,7 +81407,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 469.65578,
@@ -81402,7 +81427,8 @@
                             "Kitchen towel?",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "45b0b47e-42fd-4e7e-ba9f-5776095625da",
@@ -81503,7 +81529,8 @@
                             "white plate",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 419.20132,
@@ -81526,7 +81553,8 @@
                             "washed it",
                             "wash"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 469.3,
@@ -81545,7 +81573,8 @@
                             "green towel",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 475.265,
@@ -81562,7 +81591,8 @@
                             "Did I close the tap?",
                             ""
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "eb3cd6c8-3f77-4134-a95f-5c1d8e7cbe83",
@@ -83043,7 +83073,8 @@
                             "Tools",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 103.46128,
@@ -83062,7 +83093,8 @@
                             "Blue bag",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 316.72763,
@@ -83190,7 +83222,8 @@
                             "Objects: What X did I Y?",
                             "Which tool did I scoop saw dust from saw with?"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 114.72982,
@@ -83209,7 +83242,8 @@
                             "Blue bag",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 316.271,
@@ -84596,7 +84630,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "02f41ba1-1675-48f4-9171-fed3acbf87b6"
@@ -84730,7 +84765,8 @@
                             "carry",
                             "carry"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 471.12823,
@@ -84749,7 +84785,8 @@
                             "phone",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 473.64545,
@@ -84768,7 +84805,8 @@
                             "scooter",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "b044881c-cf83-4d66-99ed-0e9286f3d2c9"
@@ -87377,7 +87415,8 @@
                             "cans of spray are on the the rack",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "8534186a-c784-42cf-9a90-058b50d93086"
@@ -87507,7 +87546,8 @@
                             "X Text (Optional):phone",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 453.264,
@@ -87530,7 +87570,8 @@
                             "Y Text (Optional):I picked it",
                             "Y Verb (Optional):pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 453.28749,
@@ -87549,7 +87590,8 @@
                             "X Text (Optional):silver spray cans",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "e62598c4-8392-4323-8fe0-8e2e26d1e998"
@@ -88731,7 +88773,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 134.74505,
@@ -88754,7 +88797,8 @@
                             " I used it first",
                             "use"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 182.31025,
@@ -88777,7 +88821,8 @@
                             "pick from the floor",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 363.95846,
@@ -88927,7 +88972,8 @@
                             "picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 175.0,
@@ -88946,7 +88992,8 @@
                             "nails",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 220.0,
@@ -88965,7 +89012,8 @@
                             "wood",
                             "fix"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "f0f5dfd7-4112-4443-b34d-941a4c80e6e1"
@@ -90877,7 +90925,8 @@
                             "the bucket I picked from the ground",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 90.32871,
@@ -90898,7 +90947,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 101.48415,
@@ -90919,7 +90969,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 140.04737,
@@ -90942,7 +90993,8 @@
                             "I climbed to the top of the building",
                             "climb"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 317.98506,
@@ -91048,7 +91100,8 @@
                             "drilling machine",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 30.90254,
@@ -91067,7 +91120,8 @@
                             "ball",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 70.07119,
@@ -91086,7 +91140,8 @@
                             "bottle",
                             "see"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "c2ee1032-d745-4ed2-83c7-cacb91dff6d5"
@@ -98173,7 +98228,8 @@
                             "did I take first",
                             "take"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 160.0,
@@ -98196,7 +98252,8 @@
                             "did I first take",
                             "take"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 243.0,
@@ -98330,7 +98387,8 @@
                             "jug",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 109.41977,
@@ -98349,7 +98407,8 @@
                             "calendar ",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 133.98017,
@@ -98372,7 +98431,8 @@
                             "I weighed the dough",
                             "weigh"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 292.59493,
@@ -101940,7 +102000,8 @@
                             "I took it",
                             "take"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 364.0,
@@ -101963,7 +102024,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 371.0,
@@ -101986,7 +102048,8 @@
                             "I took it",
                             "take"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 472.0,
@@ -102009,7 +102072,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "80def9fa-3193-4c91-996c-f3afdae123e9"
@@ -109199,7 +109263,8 @@
                             "jug",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 65.564,
@@ -109222,7 +109287,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 124.95889,
@@ -109241,7 +109307,8 @@
                             "pieces of dough did I put in the oven",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 180.177,
@@ -109264,7 +109331,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 249.31601,
@@ -109283,7 +109351,8 @@
                             "pieces of rolled dough",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 333.76748,
@@ -109383,7 +109452,8 @@
                             "the jug of water ",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 67.27012,
@@ -109402,7 +109472,8 @@
                             "trays of doughs did I put  in the oven ",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 208.00287,
@@ -109421,7 +109492,8 @@
                             "the dough",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 237.82891,
@@ -111636,7 +111708,8 @@
                             null,
                             "Answer (Optional):2"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 54.22762,
@@ -111659,7 +111732,8 @@
                             "Y Text (Optional):I picked it up",
                             "Y Verb (Optional):pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 60.89693,
@@ -111682,7 +111756,8 @@
                             "Y Text (Optional):I tighten with the spanner",
                             "Y Verb (Optional):tighten"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 115.251,
@@ -111707,7 +111782,8 @@
                             null,
                             "Answer (Optional):on the table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 190.71915,
@@ -111730,7 +111806,8 @@
                             "Y Text (Optional):I inflate with the tyre inflator last",
                             "Y Verb (Optional):[verb_not_in_list]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 200.62193,
@@ -111749,7 +111826,8 @@
                             "X Text (Optional):tyre inflator",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 299.24059,
@@ -111825,7 +111903,8 @@
                             "Y Text (Optional):I picked it",
                             "Y Verb (Optional):pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 115.733,
@@ -111850,7 +111929,8 @@
                             null,
                             "Answer (Optional):on the workbench"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 152.40507,
@@ -111875,7 +111955,8 @@
                             null,
                             "Answer (Optional):on the table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 183.19599,
@@ -111894,7 +111975,8 @@
                             "X Text (Optional):the nose mask",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 200.33241,
@@ -111913,7 +111995,8 @@
                             "X Text (Optional):the tyre inflator",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 262.95734,
@@ -111932,7 +112015,8 @@
                             "X Text (Optional):the bicycle pump",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 295.57107,
@@ -115805,7 +115889,8 @@
                             "Y Verb (Optional):pick",
                             "Answer (Optional):on the work table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 87.58937,
@@ -115824,7 +115909,8 @@
                             "X Text (Optional):the table clamp",
                             "X Verb (Optional):[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 140.93802,
@@ -115849,7 +115935,8 @@
                             "Y Verb (Optional):pick",
                             "Answer (Optional):in a carton on the table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 206.75142,
@@ -117786,7 +117873,8 @@
                             "I removed it",
                             "remove"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 94.06872,
@@ -117805,7 +117893,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 215.66764,
@@ -117828,7 +117917,8 @@
                             "I pull out",
                             "pull"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 315.86292,
@@ -117918,7 +118008,8 @@
                             "spanner",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 211.80921,
@@ -117941,7 +118032,8 @@
                             "I picked it",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 314.79101,
@@ -121642,7 +121734,8 @@
                             null,
                             "tighten"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 240.0,
@@ -121665,7 +121758,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 301.0,
@@ -121688,7 +121782,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 363.0,
@@ -121711,7 +121806,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 435.0,
@@ -121734,7 +121830,8 @@
                             null,
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a"
@@ -121762,7 +121859,8 @@
                             " drop on the table",
                             "drop"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 303.43031,
@@ -121783,7 +121881,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 305.69457,
@@ -121806,7 +121905,8 @@
                             "drop into the green paint bucket",
                             "drop"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 344.29953,
@@ -121827,7 +121927,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 362.24928,
@@ -121848,7 +121949,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 369.36043,
@@ -121869,7 +121971,8 @@
                             "[verb_not_applicable]",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 370.29484,
@@ -121892,7 +121995,8 @@
                             " the chain hung across the workshop entrance",
                             "hang"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 479.04248,
@@ -124093,7 +124197,8 @@
                             "drop ",
                             "drop"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 87.11069,
@@ -124116,7 +124221,8 @@
                             "pick",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 121.14253,
@@ -124139,7 +124245,8 @@
                             "pick",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 125.93855,
@@ -124162,7 +124269,8 @@
                             "unscrewed a nut ",
                             "unscrew"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 163.43712,
@@ -124185,7 +124293,8 @@
                             "pick from the table ",
                             "pick"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 293.64707,
@@ -124267,7 +124376,8 @@
                             "[verb_not_applicable]",
                             "box on a table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 289.73483,
@@ -128399,7 +128509,8 @@
                             "[verb_not_applicable]",
                             "I "
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 0.55084,
@@ -128418,7 +128529,8 @@
                             "Pencils",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 37.59712,
@@ -128437,7 +128549,8 @@
                             "Toolboxes",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 47.47331,
@@ -128619,7 +128732,8 @@
                             "[verb_not_applicable]",
                             "was"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 283.24555,
@@ -128642,7 +128756,8 @@
                             null,
                             "use"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 443.1891,
@@ -128661,7 +128776,8 @@
                             "black tape",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "ba818067-7fe5-4acc-808f-06860267447b"
@@ -128761,7 +128877,8 @@
                             "Markers",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 232.31656,
@@ -128780,7 +128897,8 @@
                             "Plastic clips",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 275.68612,
@@ -128799,7 +128917,8 @@
                             "Power boxes",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     },
                     {
                         "clip_start_sec": 366.95237,
@@ -128822,7 +128941,8 @@
                             "before i took it",
                             "take"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I observed"
                     }
                 ],
                 "annotation_uid": "5f0ecdce-5941-442c-8f36-18d000ba2b7a"
@@ -130016,7 +130136,8 @@
                             null,
                             "Answer (Optional):on the table"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 308.35831,
@@ -130041,7 +130162,8 @@
                             "Y Verb (Optional):spray",
                             "Answer (Optional):the bicycle chain area"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "e8bfe9a8-82df-4a82-a78e-436def36c259",
@@ -130124,7 +130246,8 @@
                             "the red spray can",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 306.4383,
@@ -130143,7 +130266,8 @@
                             "last turned the bicycle pedal",
                             "turn"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 338.15288,
@@ -130162,7 +130286,8 @@
                             "the spanner",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "2fd2bb1b-f94e-420f-9871-a578bdebea3a",
@@ -132271,7 +132396,8 @@
                             "dough portions",
                             "[verb_not_applicable]"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     }
                 ],
                 "annotation_uid": "4addc56a-6237-4bc3-a4a3-c462d2e7e3bc",
@@ -142980,7 +143106,8 @@
                             "Lettuce",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 38.53007,
@@ -142999,7 +143126,8 @@
                             "Rack",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 165.15276,
@@ -143018,7 +143146,8 @@
                             "carrier bag",
                             "put"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 252.00544,
@@ -143137,7 +143266,8 @@
                             "carry",
                             "empty"
                         ],
-                        "overlap_ts": true
+                        "overlap_ts": true,
+                        "query_label": "question about what I did"
                     },
                     {
                         "clip_start_sec": 367.95673,
