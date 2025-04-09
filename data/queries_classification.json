@@ -397,7 +397,7 @@
     },
     {
         "query": "Where is my phone?",
-        "classification": "Type 2 (what I observed)",
+        "classification": "Type 2 (what I did)",
         "confidence": 0.7487559914588928,
         "detailed_scores": {
             "question about what I did": 0.7487559914588928,
@@ -430,7 +430,7 @@
     },
     {
         "query": "Where is my phone?",
-        "classification": "Type 2 (what I observed)",
+        "classification": "Type 2 (what I did)",
         "confidence": 0.7487559914588928,
         "detailed_scores": {
             "question about what I did": 0.7487559914588928,
@@ -683,7 +683,7 @@
     },
     {
         "query": "Where was the lug wrench before I took it?",
-        "classification": "Type 2 (what I observed)",
+        "classification": "Type 2 (what I did)",
         "confidence": 0.500674843788147,
         "detailed_scores": {
             "question about what I did": 0.500674843788147,
