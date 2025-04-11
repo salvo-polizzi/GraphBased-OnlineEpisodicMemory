@@ -1,0 +1,1810 @@
+[
+    {
+        "video_uid": "2ca764bf-10d3-4a76-8ec2-e7eec63c6e34",
+        "annotation_uid": "d441578e-c373-4eda-9c67-2f7c698f6038",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                39113,
+                39203
+            ],
+            [
+                38746,
+                38760
+            ],
+            [
+                38890,
+                38902
+            ],
+            [
+                37815,
+                37857
+            ],
+            [
+                37189,
+                37310
+            ]
+        ]
+    },
+    {
+        "video_uid": "2ca764bf-10d3-4a76-8ec2-e7eec63c6e34",
+        "annotation_uid": "d441578e-c373-4eda-9c67-2f7c698f6038",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                37671,
+                37679
+            ],
+            [
+                38962,
+                38978
+            ],
+            [
+                39008,
+                39028
+            ],
+            [
+                39113,
+                39203
+            ],
+            [
+                38435,
+                38450
+            ]
+        ]
+    },
+    {
+        "video_uid": "70c8bd4f-bfe1-4fb5-82ad-7d763cc28935",
+        "annotation_uid": "c4544b86-7d46-4188-9e4a-9f9ea9c7344a",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                7260,
+                7385
+            ],
+            [
+                6729,
+                6783
+            ],
+            [
+                7251,
+                7333
+            ],
+            [
+                5698,
+                5708
+            ],
+            [
+                4922,
+                4942
+            ]
+        ]
+    },
+    {
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922",
+        "annotation_uid": "c6be4c84-f615-4537-8cc9-6bfaa1dfcabf",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                11001,
+                11112
+            ],
+            [
+                11088,
+                11124
+            ],
+            [
+                16089,
+                16103
+            ],
+            [
+                9148,
+                9173
+            ],
+            [
+                15694,
+                15713
+            ]
+        ]
+    },
+    {
+        "video_uid": "b4707bc6-3579-4992-93ec-0eff21ba8922",
+        "annotation_uid": "c6be4c84-f615-4537-8cc9-6bfaa1dfcabf",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                15018,
+                15242
+            ],
+            [
+                11151,
+                11274
+            ],
+            [
+                10155,
+                10231
+            ],
+            [
+                9618,
+                9639
+            ],
+            [
+                9148,
+                9173
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                55909,
+                55966
+            ],
+            [
+                55911,
+                55940
+            ],
+            [
+                55779,
+                55911
+            ],
+            [
+                56070,
+                56204
+            ],
+            [
+                56316,
+                56375
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                55228,
+                55314
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                55704,
+                55839
+            ],
+            [
+                57084,
+                57206
+            ],
+            [
+                57585,
+                57709
+            ],
+            [
+                57964,
+                58067
+            ],
+            [
+                56560,
+                56743
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                56316,
+                56375
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                55704,
+                55839
+            ],
+            [
+                56560,
+                56743
+            ],
+            [
+                60066,
+                60143
+            ],
+            [
+                59537,
+                59687
+            ],
+            [
+                57084,
+                58066
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "20bdc76c-5494-43a9-8db5-fb244e6650b1",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                61907,
+                61968
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                56316,
+                56375
+            ],
+            [
+                55044,
+                55085
+            ],
+            [
+                60344,
+                60398
+            ],
+            [
+                59530,
+                59649
+            ],
+            [
+                59710,
+                59755
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                55704,
+                55839
+            ],
+            [
+                57084,
+                57206
+            ],
+            [
+                57585,
+                57709
+            ],
+            [
+                57964,
+                58067
+            ],
+            [
+                60066,
+                60143
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                55704,
+                55839
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                56560,
+                56743
+            ],
+            [
+                55704,
+                55839
+            ],
+            [
+                55544,
+                55580
+            ],
+            [
+                57084,
+                57206
+            ],
+            [
+                61907,
+                61968
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                54284,
+                54297
+            ],
+            [
+                54087,
+                54096
+            ],
+            [
+                55228,
+                55314
+            ],
+            [
+                61907,
+                61968
+            ],
+            [
+                61346,
+                61429
+            ]
+        ]
+    },
+    {
+        "video_uid": "53da674a-089d-428a-a719-e322b2de002b",
+        "annotation_uid": "d0399175-6f40-466a-8bb9-e63162d0192a",
+        "query_idx": 8,
+        "predicted_times": [
+            [
+                61907,
+                61968
+            ]
+        ]
+    },
+    {
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b",
+        "annotation_uid": "45b0b47e-42fd-4e7e-ba9f-5776095625da",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                13744,
+                13777
+            ],
+            [
+                11143,
+                11188
+            ],
+            [
+                11435,
+                11495
+            ],
+            [
+                12224,
+                12270
+            ],
+            [
+                12694,
+                12718
+            ]
+        ]
+    },
+    {
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b",
+        "annotation_uid": "45b0b47e-42fd-4e7e-ba9f-5776095625da",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                17174,
+                17201
+            ],
+            [
+                15672,
+                15695
+            ],
+            [
+                15601,
+                15628
+            ],
+            [
+                17114,
+                17137
+            ],
+            [
+                17752,
+                17770
+            ]
+        ]
+    },
+    {
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b",
+        "annotation_uid": "45b0b47e-42fd-4e7e-ba9f-5776095625da",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                16931,
+                16943
+            ],
+            [
+                16763,
+                16813
+            ],
+            [
+                16556,
+                16790
+            ],
+            [
+                16353,
+                16492
+            ],
+            [
+                15694,
+                15725
+            ]
+        ]
+    },
+    {
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b",
+        "annotation_uid": "eb3cd6c8-3f77-4134-a95f-5c1d8e7cbe83",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                16353,
+                16492
+            ],
+            [
+                16556,
+                16790
+            ],
+            [
+                16919,
+                16925
+            ],
+            [
+                16763,
+                16813
+            ],
+            [
+                15672,
+                15695
+            ]
+        ]
+    },
+    {
+        "video_uid": "e0c4d2c7-fd50-4c50-b40e-e1eda4a5708b",
+        "annotation_uid": "eb3cd6c8-3f77-4134-a95f-5c1d8e7cbe83",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                15537,
+                15568
+            ],
+            [
+                10104,
+                10131
+            ]
+        ]
+    },
+    {
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab",
+        "annotation_uid": "c3aacc23-059c-4200-9ec3-afab84496838",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                295,
+                327
+            ],
+            [
+                347,
+                428
+            ],
+            [
+                515,
+                557
+            ],
+            [
+                2516,
+                2551
+            ]
+        ]
+    },
+    {
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab",
+        "annotation_uid": "c3aacc23-059c-4200-9ec3-afab84496838",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                3464,
+                3614
+            ],
+            [
+                3477,
+                3513
+            ],
+            [
+                347,
+                428
+            ],
+            [
+                3559,
+                3610
+            ],
+            [
+                3610,
+                3636
+            ]
+        ]
+    },
+    {
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab",
+        "annotation_uid": "f98a7f8a-98da-4b77-8353-9a1ed5be7b3c",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                347,
+                428
+            ],
+            [
+                295,
+                327
+            ],
+            [
+                515,
+                557
+            ],
+            [
+                2516,
+                2551
+            ],
+            [
+                250,
+                305
+            ]
+        ]
+    },
+    {
+        "video_uid": "8d50f526-624c-40bd-b696-7ad6ce5746ab",
+        "annotation_uid": "f98a7f8a-98da-4b77-8353-9a1ed5be7b3c",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                3464,
+                3614
+            ],
+            [
+                3477,
+                3513
+            ],
+            [
+                3559,
+                3610
+            ],
+            [
+                3610,
+                3636
+            ],
+            [
+                3676,
+                3698
+            ]
+        ]
+    },
+    {
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d",
+        "annotation_uid": "02f41ba1-1675-48f4-9171-fed3acbf87b6",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                11165,
+                11201
+            ],
+            [
+                11959,
+                12030
+            ],
+            [
+                17483,
+                17600
+            ],
+            [
+                17550,
+                17607
+            ],
+            [
+                12287,
+                12491
+            ]
+        ]
+    },
+    {
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d",
+        "annotation_uid": "b044881c-cf83-4d66-99ed-0e9286f3d2c9",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                9153,
+                9274
+            ],
+            [
+                10922,
+                11065
+            ],
+            [
+                11852,
+                11886
+            ],
+            [
+                12287,
+                12491
+            ],
+            [
+                15327,
+                15447
+            ]
+        ]
+    },
+    {
+        "video_uid": "da32ff6e-27b2-47e6-b38f-dbf7a36b5f4d",
+        "annotation_uid": "b044881c-cf83-4d66-99ed-0e9286f3d2c9",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                11153,
+                11177
+            ],
+            [
+                17550,
+                17607
+            ],
+            [
+                17483,
+                17600
+            ],
+            [
+                12287,
+                12491
+            ],
+            [
+                15327,
+                15447
+            ]
+        ]
+    },
+    {
+        "video_uid": "98dc31a1-edbb-42d6-8d1c-0b43fe6f9c28",
+        "annotation_uid": "e62598c4-8392-4323-8fe0-8e2e26d1e998",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                23051,
+                23104
+            ],
+            [
+                23177,
+                23249
+            ],
+            [
+                23249,
+                23268
+            ],
+            [
+                22747,
+                22761
+            ],
+            [
+                18430,
+                18452
+            ]
+        ]
+    },
+    {
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb",
+        "annotation_uid": "4c5daf0f-19e6-41e7-b299-a006f91def9c",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                728,
+                747
+            ]
+        ]
+    },
+    {
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb",
+        "annotation_uid": "4c5daf0f-19e6-41e7-b299-a006f91def9c",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                179,
+                206
+            ],
+            [
+                305,
+                343
+            ],
+            [
+                8544,
+                8558
+            ],
+            [
+                8643,
+                8670
+            ],
+            [
+                8684,
+                8718
+            ]
+        ]
+    },
+    {
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb",
+        "annotation_uid": "f0f5dfd7-4112-4443-b34d-941a4c80e6e1",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                728,
+                747
+            ],
+            [
+                800,
+                815
+            ],
+            [
+                8876,
+                8926
+            ],
+            [
+                9014,
+                9056
+            ],
+            [
+                8544,
+                8558
+            ]
+        ]
+    },
+    {
+        "video_uid": "c6da6ceb-5f40-436b-8c83-76458f46b3fb",
+        "annotation_uid": "f0f5dfd7-4112-4443-b34d-941a4c80e6e1",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                8876,
+                8926
+            ],
+            [
+                9014,
+                9056
+            ],
+            [
+                728,
+                747
+            ],
+            [
+                800,
+                815
+            ],
+            [
+                8719,
+                8732
+            ]
+        ]
+    },
+    {
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db",
+        "annotation_uid": "4d40ca52-be09-439d-ba52-8a51f152f07b",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                4532,
+                4601
+            ],
+            [
+                487,
+                623
+            ]
+        ]
+    },
+    {
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db",
+        "annotation_uid": "4d40ca52-be09-439d-ba52-8a51f152f07b",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                5870,
+                5901
+            ],
+            [
+                6150,
+                6193
+            ]
+        ]
+    },
+    {
+        "video_uid": "127392a3-036a-4af6-9db9-ca00141229db",
+        "annotation_uid": "c2ee1032-d745-4ed2-83c7-cacb91dff6d5",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                8937,
+                8988
+            ],
+            [
+                3886,
+                4058
+            ],
+            [
+                2847,
+                3023
+            ],
+            [
+                8821,
+                8847
+            ]
+        ]
+    },
+    {
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91",
+        "annotation_uid": "b98466e2-503f-4507-b83b-3f296762920b",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                4746,
+                4768
+            ]
+        ]
+    },
+    {
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91",
+        "annotation_uid": "b98466e2-503f-4507-b83b-3f296762920b",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                7539,
+                7560
+            ]
+        ]
+    },
+    {
+        "video_uid": "26202090-684d-4be8-b3cc-de04da827e91",
+        "annotation_uid": "f19ffc01-8f9f-4dc2-8577-1aac6f09cf88",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                4886,
+                4939
+            ],
+            [
+                6225,
+                6331
+            ],
+            [
+                3686,
+                3733
+            ],
+            [
+                3549,
+                3625
+            ],
+            [
+                7260,
+                7281
+            ]
+        ]
+    },
+    {
+        "video_uid": "3fc288bb-1082-4ec5-96a7-75bb61144b11",
+        "annotation_uid": "80def9fa-3193-4c91-996c-f3afdae123e9",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                11235,
+                11257
+            ],
+            [
+                11006,
+                11235
+            ],
+            [
+                10980,
+                11006
+            ],
+            [
+                15368,
+                16268
+            ],
+            [
+                16619,
+                16660
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "d1db85c4-bfd4-4acc-aa0f-c174d363b459",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                560,
+                678
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "d1db85c4-bfd4-4acc-aa0f-c174d363b459",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                7984,
+                8003
+            ],
+            [
+                8023,
+                8080
+            ],
+            [
+                8091,
+                8204
+            ],
+            [
+                8574,
+                8589
+            ],
+            [
+                8728,
+                8861
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "d1db85c4-bfd4-4acc-aa0f-c174d363b459",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                7984,
+                8003
+            ],
+            [
+                8023,
+                8080
+            ],
+            [
+                8091,
+                8204
+            ],
+            [
+                8574,
+                8589
+            ],
+            [
+                8785,
+                8824
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "7dd66fa8-2958-404d-85fe-bcabab26e42c",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                3324,
+                3345
+            ],
+            [
+                1061,
+                1084
+            ],
+            [
+                2707,
+                2872
+            ],
+            [
+                4516,
+                4520
+            ],
+            [
+                2830,
+                2875
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "7dd66fa8-2958-404d-85fe-bcabab26e42c",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                2267,
+                2295
+            ],
+            [
+                2357,
+                2388
+            ],
+            [
+                2467,
+                2517
+            ],
+            [
+                5015,
+                5047
+            ],
+            [
+                8023,
+                8080
+            ]
+        ]
+    },
+    {
+        "video_uid": "9adc0c59-1167-4311-abf3-7b57a0743b1d",
+        "annotation_uid": "7dd66fa8-2958-404d-85fe-bcabab26e42c",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                7984,
+                8003
+            ],
+            [
+                8023,
+                8080
+            ],
+            [
+                8091,
+                8204
+            ],
+            [
+                8574,
+                8589
+            ],
+            [
+                7702,
+                7903
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "ee5d20ca-bf55-4630-8071-8cb8bb079e22",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                6324,
+                6556
+            ],
+            [
+                1691,
+                1825
+            ],
+            [
+                1696,
+                1861
+            ],
+            [
+                3633,
+                3688
+            ],
+            [
+                7965,
+                7998
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "ee5d20ca-bf55-4630-8071-8cb8bb079e22",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                2045,
+                2193
+            ],
+            [
+                2460,
+                2538
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "ee5d20ca-bf55-4630-8071-8cb8bb079e22",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                3517,
+                3540
+            ],
+            [
+                8760,
+                8774
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "ee5d20ca-bf55-4630-8071-8cb8bb079e22",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                3760,
+                3812
+            ],
+            [
+                4049,
+                4073
+            ],
+            [
+                4157,
+                4209
+            ],
+            [
+                4323,
+                4395
+            ],
+            [
+                5729,
+                5801
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "ee5d20ca-bf55-4630-8071-8cb8bb079e22",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                4157,
+                4209
+            ],
+            [
+                3517,
+                3540
+            ],
+            [
+                8760,
+                8774
+            ],
+            [
+                4049,
+                4073
+            ],
+            [
+                5922,
+                5931
+            ]
+        ]
+    },
+    {
+        "video_uid": "a69ae4a8-8e1d-47c1-bbd0-de2bb4a33fca",
+        "annotation_uid": "c9438fbb-3faa-48bc-9c70-983b6da53d19",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                4157,
+                4209
+            ],
+            [
+                3760,
+                3812
+            ],
+            [
+                4049,
+                4073
+            ],
+            [
+                3517,
+                3540
+            ],
+            [
+                8760,
+                8774
+            ]
+        ]
+    },
+    {
+        "video_uid": "e84c2ee8-0e6a-4d77-953d-00fb5afd76c4",
+        "annotation_uid": "94c95ea8-670d-4769-b106-29d2ed2628ce",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                21338,
+                21358
+            ]
+        ]
+    },
+    {
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991",
+        "annotation_uid": "b2398428-9f48-4aef-a580-7f5fb809511a",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                4358,
+                4523
+            ],
+            [
+                5009,
+                5135
+            ],
+            [
+                2059,
+                2190
+            ]
+        ]
+    },
+    {
+        "video_uid": "b6ae365a-dd70-42c4-90d6-e0351778d991",
+        "annotation_uid": "b2398428-9f48-4aef-a580-7f5fb809511a",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                6876,
+                7029
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                16335,
+                16493
+            ],
+            [
+                14796,
+                14825
+            ],
+            [
+                11538,
+                11575
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a",
+        "query_idx": 6,
+        "predicted_times": [
+            [
+                9951,
+                10020
+            ],
+            [
+                10000,
+                10037
+            ],
+            [
+                9899,
+                9975
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                9951,
+                10020
+            ],
+            [
+                10000,
+                10037
+            ],
+            [
+                9899,
+                9975
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a",
+        "query_idx": 8,
+        "predicted_times": [
+            [
+                11737,
+                11762
+            ],
+            [
+                11538,
+                11575
+            ],
+            [
+                11798,
+                11811
+            ],
+            [
+                14796,
+                14825
+            ],
+            [
+                14481,
+                14609
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "72156df0-50d9-4ce2-a973-2a28b52f813a",
+        "query_idx": 9,
+        "predicted_times": [
+            [
+                16335,
+                16493
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "a39299ba-3be2-4d18-ac8d-eb9799bb6615",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                10149,
+                10272
+            ],
+            [
+                10275,
+                10431
+            ],
+            [
+                10702,
+                10731
+            ],
+            [
+                11737,
+                11762
+            ],
+            [
+                13296,
+                13418
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "a39299ba-3be2-4d18-ac8d-eb9799bb6615",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                11737,
+                11762
+            ],
+            [
+                11798,
+                11811
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "a39299ba-3be2-4d18-ac8d-eb9799bb6615",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                11191,
+                11203
+            ],
+            [
+                10149,
+                10272
+            ],
+            [
+                10274,
+                10409
+            ],
+            [
+                10702,
+                10731
+            ],
+            [
+                13296,
+                13418
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "a39299ba-3be2-4d18-ac8d-eb9799bb6615",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                15737,
+                15914
+            ],
+            [
+                10702,
+                10731
+            ],
+            [
+                14599,
+                14630
+            ]
+        ]
+    },
+    {
+        "video_uid": "c037be7a-e56b-4053-a48b-c593bf069ef4",
+        "annotation_uid": "a39299ba-3be2-4d18-ac8d-eb9799bb6615",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                13778,
+                13843
+            ]
+        ]
+    },
+    {
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060",
+        "annotation_uid": "e4d41681-afd3-4a74-885a-09c44805fa65",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                13973,
+                14006
+            ]
+        ]
+    },
+    {
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060",
+        "annotation_uid": "e4d41681-afd3-4a74-885a-09c44805fa65",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                15676,
+                15700
+            ],
+            [
+                15706,
+                15719
+            ],
+            [
+                16727,
+                16742
+            ],
+            [
+                16850,
+                16859
+            ],
+            [
+                14645,
+                14673
+            ]
+        ]
+    },
+    {
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060",
+        "annotation_uid": "e4d41681-afd3-4a74-885a-09c44805fa65",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                9695,
+                9708
+            ],
+            [
+                13973,
+                14006
+            ]
+        ]
+    },
+    {
+        "video_uid": "a0d60a9f-380d-42d8-b73d-b652f639b060",
+        "annotation_uid": "e4d41681-afd3-4a74-885a-09c44805fa65",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                13973,
+                14006
+            ]
+        ]
+    },
+    {
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6",
+        "annotation_uid": "ba818067-7fe5-4acc-808f-06860267447b",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                11306,
+                11328
+            ],
+            [
+                11858,
+                11873
+            ],
+            [
+                11349,
+                11367
+            ],
+            [
+                11190,
+                11213
+            ],
+            [
+                11386,
+                11421
+            ]
+        ]
+    },
+    {
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6",
+        "annotation_uid": "ba818067-7fe5-4acc-808f-06860267447b",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                16418,
+                16429
+            ],
+            [
+                16466,
+                16502
+            ],
+            [
+                16813,
+                16830
+            ],
+            [
+                16845,
+                16876
+            ],
+            [
+                11985,
+                11998
+            ]
+        ]
+    },
+    {
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6",
+        "annotation_uid": "5f0ecdce-5941-442c-8f36-18d000ba2b7a",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                9487,
+                9524
+            ],
+            [
+                9562,
+                9568
+            ],
+            [
+                16418,
+                16429
+            ],
+            [
+                16466,
+                16502
+            ],
+            [
+                11306,
+                11328
+            ]
+        ]
+    },
+    {
+        "video_uid": "d1f59fb1-5f81-4bd4-b3f1-81d69ab71ef6",
+        "annotation_uid": "5f0ecdce-5941-442c-8f36-18d000ba2b7a",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                13314,
+                13443
+            ],
+            [
+                9029,
+                9081
+            ],
+            [
+                10853,
+                10920
+            ],
+            [
+                10369,
+                10410
+            ],
+            [
+                11028,
+                11127
+            ]
+        ]
+    },
+    {
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192",
+        "annotation_uid": "e8bfe9a8-82df-4a82-a78e-436def36c259",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                9504,
+                9606
+            ],
+            [
+                9129,
+                9176
+            ],
+            [
+                11601,
+                11688
+            ],
+            [
+                12894,
+                12921
+            ]
+        ]
+    },
+    {
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192",
+        "annotation_uid": "e8bfe9a8-82df-4a82-a78e-436def36c259",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                11953,
+                12087
+            ],
+            [
+                11857,
+                11932
+            ],
+            [
+                11117,
+                11208
+            ]
+        ]
+    },
+    {
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192",
+        "annotation_uid": "2fd2bb1b-f94e-420f-9871-a578bdebea3a",
+        "query_idx": 3,
+        "predicted_times": [
+            [
+                12894,
+                12921
+            ]
+        ]
+    },
+    {
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192",
+        "annotation_uid": "2fd2bb1b-f94e-420f-9871-a578bdebea3a",
+        "query_idx": 4,
+        "predicted_times": [
+            [
+                11953,
+                12087
+            ]
+        ]
+    },
+    {
+        "video_uid": "fdcdf464-a350-452d-9741-f6725e138192",
+        "annotation_uid": "2fd2bb1b-f94e-420f-9871-a578bdebea3a",
+        "query_idx": 5,
+        "predicted_times": [
+            [
+                9504,
+                9606
+            ],
+            [
+                9129,
+                9176
+            ]
+        ]
+    },
+    {
+        "video_uid": "3534864b-2289-4aaf-b3ed-10eeeee7acd2",
+        "annotation_uid": "4addc56a-6237-4bc3-a4a3-c462d2e7e3bc",
+        "query_idx": 7,
+        "predicted_times": [
+            [
+                17430,
+                17663
+            ]
+        ]
+    },
+    {
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8",
+        "annotation_uid": "7bfc82e3-5a30-4ee0-b22a-076c2a17ed65",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                3280,
+                3301
+            ]
+        ]
+    },
+    {
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8",
+        "annotation_uid": "7bfc82e3-5a30-4ee0-b22a-076c2a17ed65",
+        "query_idx": 1,
+        "predicted_times": [
+            [
+                3280,
+                3301
+            ],
+            [
+                4452,
+                4464
+            ],
+            [
+                1945,
+                1966
+            ],
+            [
+                7876,
+                7903
+            ],
+            [
+                2066,
+                2087
+            ]
+        ]
+    },
+    {
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8",
+        "annotation_uid": "7bfc82e3-5a30-4ee0-b22a-076c2a17ed65",
+        "query_idx": 2,
+        "predicted_times": [
+            [
+                4452,
+                4464
+            ],
+            [
+                7876,
+                7903
+            ],
+            [
+                3697,
+                3722
+            ],
+            [
+                3532,
+                3551
+            ],
+            [
+                3818,
+                3842
+            ]
+        ]
+    },
+    {
+        "video_uid": "7d6d6cae-0601-485d-b900-482b4254e9f8",
+        "annotation_uid": "182b88b6-1476-4f25-82fb-85e2d9605686",
+        "query_idx": 0,
+        "predicted_times": [
+            [
+                3280,
+                3301
+            ],
+            [
+                4452,
+                4464
+            ],
+            [
+                7876,
+                7903
+            ],
+            [
+                3818,
+                3842
+            ],
+            [
+                8460,
+                8543
+            ]
+        ]
+    }
+]
