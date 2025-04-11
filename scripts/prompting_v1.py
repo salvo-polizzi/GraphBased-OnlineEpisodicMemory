@@ -1,0 +1,299 @@
+import csv
+import json
+import argparse
+import re
+from openai import OpenAI
+
+from graph_encoders import graph_txt_to_nx, triplet_encoder, incident_encoder
+
+
+INTRO_TRIPLET_PROMPT = """
+You are an assistant that answers questions in natural language about events that happened in a first-person video. You'll be provided with a sequence of graphs describing the actions retrieved from a first-person view video.
+
+YOUR TASK:
+Analyze the action scene graphs and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
+
+DATA STRUCTURE:
+The video is represented as triplet-style action scene graphs G(i), where each relationship is a triplet:
+- Each G(i) represents a sequential action in the video (G(1) happens first, then G(2), etc.)
+- For each action index i, the graph G(i) consists of triplets (node1, relation, node2):
+  * (CW, action, verb)
+  * (verb, direct object, object)
+  * (verb, with, tool)
+  * (object1, relation, object2)
+  * Each G(i) has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
+
+Review the video scene graphs carefully and provide:
+1. Up to 5 possible answers, each containing:
+   - start_frame (integer): where the relevant action begins
+   - end_frame (integer): where the relevant action ends
+   - reasoning (string): your explanation for why you chose these frames
+
+YOUR RESPONSE MUST BE A JSON ARRAY OF OBJECTS:
+[
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  ...
+]
+
+Include at least 1 prediction and at most 5 predictions, ordered from most likely to least likely.
+"""
+
+INTRO_INCIDENT_PROMPT = """
+You are an assistant that answers questions in natural language about events that happened in a first-person video. You'll be provided with a sequence of graphs describing the actions retrieved from a first-person view video.
+
+YOUR TASK:
+Analyze the action scene graphs and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
+
+DATA STRUCTURE:
+The video is represented as incident-style action scene graphs G(i), where each node is described with all its connections:
+- Each G(i) represents a sequential action in the video (G(1) happens first, then G(2), etc.)
+- For each action index i, the graph G(i) lists:
+  * The camera wearer (CW) node and its connections
+  * Each object node and all nodes it connects to
+  * Each frame has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
+
+Review the video scene graphs carefully and provide:
+1. Up to 5 possible answers, each containing:
+   - start_frame (integer): where the relevant action begins
+   - end_frame (integer): where the relevant action ends
+   - reasoning (string): your explanation for why you chose these frames
+
+YOUR RESPONSE MUST BE A JSON ARRAY OF OBJECTS:
+[
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  ...
+]
+
+Include at least 1 prediction and at most 5 predictions, ordered from most likely to least likely.
+"""
+
+# Create the OpenAI client
+openai = OpenAI(
+    api_key="sk-54ad2244922b48c5ad34aff0fb1e1228",
+    base_url="https://api.deepseek.com",
+    timeout=120  # Increased timeout to allow for longer processing
+)
+
+ENCODER_FNS = {"triplet": triplet_encoder, "incident": incident_encoder}
+PREDS_PATH = ""
+GRAPHS_MEMORY_PATH = ""
+BENCHMARK_PATH = ""
+
+
+def print_prompt_to_txt(prompt):
+    with open("prompt.txt", "w") as prompt_file:
+        prompt_file.write(prompt)
+
+def build_nlq_prompt(encoder, video_uid):
+    prompt = "Context:\n"
+    prompt += INTRO_TRIPLET_PROMPT if encoder == "triplet" else INTRO_INCIDENT_PROMPT
+    prompt += "\n\nAvailable action scene graphs:\n"
+    with open(GRAPHS_MEMORY_PATH, "r") as csvfile:
+        csv_reader = csv.DictReader(csvfile)
+        index = 0
+        for row in csv_reader:
+            if row["graph_txt"] == "" or row["video_uid"] != video_uid:
+                continue
+            G = graph_txt_to_nx(row["graph_txt"])
+            prompt += ENCODER_FNS[encoder](
+                G, index, row["pre"], row["pnr"], row["post"]
+            )
+            prompt += "\n"
+            index += 1
+
+    return prompt
+
+def extract_guesses_from_text(text):
+    """
+    Parse the text response to extract multiple guesses
+    """
+    # Try to extract JSON array from the response
+    json_match = re.search(r'```json\s*(\[.*?\])\s*```', text, re.DOTALL)
+    if json_match:
+        try:
+            data = json.loads(json_match.group(1))
+            if isinstance(data, list):
+                return data
+        except json.JSONDecodeError:
+            pass
+    
+    # Try to parse regular JSON array
+    try:
+        data = json.loads(text)
+        if isinstance(data, list):
+            return data
+        elif isinstance(data, dict) and 'start_frame' in data and 'end_frame' in data:
+            # If it's a single object, convert to a list with one item
+            return [data]
+    except json.JSONDecodeError:
+        pass
+    
+    # If we can't extract a list, try to extract a single prediction and convert to list
+    single_guess = extract_single_guess_from_text(text)
+    if single_guess:
+        return [single_guess]
+    
+    # If all else fails, return None
+    return None
+
+def extract_single_guess_from_text(text):
+    """
+    Extract a single guess from text when JSON parsing fails
+    """
+    # Try to extract frame numbers using regex
+    start_frame_match = re.search(r'start_frame["\s:]+(\d+)', text, re.IGNORECASE)
+    end_frame_match = re.search(r'end_frame["\s:]+(\d+)', text, re.IGNORECASE)
+    
+    if start_frame_match and end_frame_match:
+        return {
+            "start_frame": int(start_frame_match.group(1)),
+            "end_frame": int(end_frame_match.group(1)),
+            "reasoning": "Extracted from text response"
+        }
+    
+    # Look for patterns like "Start frame: 12345"
+    start_match = re.search(r'start frame[:\s]+(\d+)', text, re.IGNORECASE)
+    end_match = re.search(r'end frame[:\s]+(\d+)', text, re.IGNORECASE)
+    
+    if start_match and end_match:
+        return {
+            "start_frame": int(start_match.group(1)),
+            "end_frame": int(end_match.group(1)),
+            "reasoning": "Extracted from text response"
+        }
+    
+    return None
+
+# get predictions in the format required for eval
+def get_nlq_predictions(encoder):
+    predictions = []
+
+    with open(BENCHMARK_PATH, "r") as benchmark_file:
+        benchmark_json = json.load(benchmark_file)
+
+    for item in benchmark_json:
+        if "nlq_annotations" not in benchmark_json[item]:
+            continue
+        video_uid = benchmark_json[item]["video_uid"]
+        for annotation in benchmark_json[item]["nlq_annotations"]:
+            annotation_uid = annotation["annotation_uid"]
+            for index in range(len(annotation["language_queries"])):
+                query = annotation["language_queries"][index]["query"]
+                if ("overlap_ts" not in annotation["language_queries"][index]
+                    or annotation["language_queries"][index]["query_label"].find("did") == -1
+                ):
+                    continue
+                
+                prompt = build_nlq_prompt(encoder, video_uid)
+                print_prompt_to_txt(prompt)
+                
+                try:
+                    print(f"Sending query: {query}")
+                    
+                    # Use the standard OpenAI client directly
+                    completion = openai.chat.completions.create(
+                        model="deepseek-reasoner",
+                        messages=[
+                            {"role": "system", "content": prompt},
+                            {"role": "user", "content": query}
+                        ],
+                        max_tokens=2000,
+                    )
+                    
+                    content = completion.choices[0].message.content
+                    # Uncomment for debugging
+                    # print(f"Raw response: {content}")
+                    
+                    # Parse the response to get multiple guesses
+                    guesses = extract_guesses_from_text(content)
+                    
+                    if guesses:
+                        print(f"Parsed {len(guesses)} guesses")
+                        # Convert guesses to the required prediction format
+                        predicted_times = []
+                        for i, guess in enumerate(guesses):
+                            predicted_times.append([guess["start_frame"], guess["end_frame"]])
+                            # Print condensed version of each guess
+                            print(f"Guess {i+1}: Start={guess['start_frame']}, End={guess['end_frame']}")
+                        
+                        new_datum = {
+                            "video_uid": video_uid,
+                            "annotation_uid": annotation_uid,
+                            "query_idx": index,
+                            "predicted_times": predicted_times,
+                        }
+                        print(f"Prediction: {new_datum}")
+                        predictions.append(new_datum)
+                    else:
+                        print("Failed to parse response")
+                
+                except Exception as e:
+                    print(f"Error processing query: {e}")
+                    continue
+
+    return predictions
+
+def main():
+    parser = argparse.ArgumentParser(
+        description="Prompt an LLM for episodic memory retrieval task"
+    )
+
+    parser.add_argument(
+        "-e", "--encoder", help="Type of graph encoder to use", required=True
+    )
+    parser.add_argument(
+        "-b",
+        "--benchmark",
+        help="Path to benchmark file to build the prompt",
+        required=True,
+    )
+    parser.add_argument(
+        "-g",
+        "--graphs",
+        help="Path to graph memory file to build the prompt",
+        required=True,
+    )
+    parser.add_argument(
+        "-p",
+        "--predictions",
+        help="Path to json file to store predictions",
+        required=True,
+    )
+
+    args = parser.parse_args()
+
+    global BENCHMARK_PATH
+    global GRAPHS_MEMORY_PATH
+    global PREDS_PATH
+    BENCHMARK_PATH = args.benchmark
+    GRAPHS_MEMORY_PATH = args.graphs
+    PREDS_PATH = args.predictions
+    
+    predictions = get_nlq_predictions(args.encoder)
+    print(f"Total predictions: {len(predictions)}")
+
+    # Write all predictions to file at once
+    with open(PREDS_PATH, "w") as file_id:
+        json.dump(predictions, file_id, indent=4)
+    print(f"Wrote {len(predictions)} predictions to {PREDS_PATH}")
+
+if __name__ == "__main__":
+    main()
