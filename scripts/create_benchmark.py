@@ -1,4 +1,7 @@
+import argparse
 import json
+import torch
+from transformers import pipeline
 
 EGO4D_PATH = "../ego4d_data/v2/annotations"
 EASG_PATH = "../EASG"
@@ -147,7 +150,71 @@ def filter_benchmark(benchmark):
         if "mq_annotations" not in benchmark[item] and "nlq_annotations" not in benchmark[item]:
             benchmark.pop(item)
 
+def classify_queries(benchmark, candidate_labels=None):
+    """
+    Perform zero-shot classification on first-person video queries to determine if they're about:
+    1. The environment/objects (not about camera wearer's actions)
+    2. Actions performed by the camera wearer
+    
+    Args:
+        queries (list): List of query strings to classify
+        candidate_labels (list, optional): Custom labels for classification.
+            Defaults to ['object or environment related', 'camera wearer action']
+    
+    Returns:
+        list: Classification results with scores
+    """
+    if candidate_labels is None:
+        candidate_labels = ['question about what I observed', 'question about what I did']
+    
+    # Initialize zero-shot classification pipeline
+    classifier = pipeline("zero-shot-classification", 
+                         model="facebook/bart-large-mnli")
+    
+    results = []
+    for item in benchmark:
+        if "nlq_annotations" in benchmark[item]:
+            video_uid = benchmark[item]["video_uid"]
+            for annotation in benchmark[item]["nlq_annotations"]:
+                annotation_uid = annotation["annotation_uid"]
+                for query_item in annotation["language_queries"]:
+                    if "overlap_ts" in query_item:
+                        result = classifier(query_item["query"], candidate_labels)
+                        # Determine the most likely category
+                        top_category = result['labels'][0]
+                        top_score = result['scores'][0]
+                        
+                        # Create a more readable result structure
+                        query_item['query_label'] = top_category 
+                        classification = {
+                            'query': query_item["query"],
+                            'classification': 'Type 1 (what I observed)' if top_category == candidate_labels[0] else 'Type 2 (what I did)',
+                            'confidence': top_score,
+                            'detailed_scores': dict(zip(result['labels'], result['scores'])),
+                            'video_uid': video_uid,
+                            'annotation_uid': annotation_uid 
+                        }
+                        
+                        results.append(classification)
+    return results
+
 def main():
+    parser = argparse.ArgumentParser(
+                    prog='Classify NLQ queries',
+                    description='What the program does'
+    ) 
+
+    parser.add_argument('--ego4d_path', required=True)
+    parser.add_argument('--easg_path', required=True)
+    parser.add_argument('--benchmark_path', required=True)
+    parser.add_argument('--classification_path', required=True)
+    args = parser.parse_args()
+
+    global EGO4D_PATH
+    global EASG_PATH
+    EGO4D_PATH = args.ego4d_path
+    EASG_PATH = args.easg_path
+
     # load moments annotations
     with open(f"{EGO4D_PATH}/moments_train.json", "r") as train_file:
         moments_train_data = json.load(train_file)
@@ -189,7 +256,7 @@ def main():
     filter_video_uids_duplicates(nlq_video_uids, "nlq_video_uids")
     filter_video_uids_duplicates(easg_video_uids, "easg_video_uids")
 
-    print("##########OVERLAP MQ#############")
+    print("==========OVERLAP MQ=============")
     moment_overlaps_uids = get_overlap_video_uids(moments_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
         moments_train_data["videos"], moment_overlaps_uids, easg_data, "moments_train_data"
@@ -199,7 +266,7 @@ def main():
     )
     get_num_queries_from_overlap_uids(moments_videos, moment_overlaps_uids, easg_data, "moments")
 
-    print("##########OVERLAP NLQ############")
+    print("==========OVERLAP NLQ============")
     nlq_overlaps_uids = get_overlap_video_uids(nlq_video_uids, easg_video_uids)
     get_num_queries_from_overlap_uids(
         nlq_train_data["videos"], nlq_overlaps_uids, easg_data, "nlq_train_data", is_nlq=True
@@ -214,8 +281,25 @@ def main():
     benchmark = create_json_benchmark(
         total_overlaps_uids, easg_data, moments_videos, nlq_videos
     )
-    with open("benchmark.json", "w") as benchmark_file:
-        json.dump(benchmark, benchmark_file, indent=4)
+    
+    print("=========CLASSIFICATION QUERIES==========")
+    results = classify_queries(benchmark)
+    with open(f"{args.benchmark_path}", "w") as benchmark_file:
+        json.dump(benchmark, benchmark_file, indent=4) 
+    
+    with open(f"{args.classification_path}", "w") as queries_classification_file:
+        json.dump(results, queries_classification_file, indent=4)
+    print("output written into " + args.classification_path + "/queries_classification.json")
+    
+    # Analyze performance
+    print("\n===== Analysis =====")
+    type1_queries = [q for q in results 
+                   if q['classification'] == 'Type 1 (what I observed)']
+    type2_queries = [q for q in results 
+                   if q['classification'] == 'Type 2 (what I did)']
+    
+    print(f"Type 1 (what I observed) queries: {len(type1_queries)}")
+    print(f"Type 2 (what I did) queries: {len(type2_queries)}")
     print("benchmark effetively created")
 
 
