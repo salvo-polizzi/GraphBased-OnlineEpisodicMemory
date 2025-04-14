@@ -57,7 +57,7 @@ def triplet_encoder(G, index, pre, pnr, post):
     return output.strip()
 
 
-def incident_encoder(G):
+def incident_encoder(G, index, pre, pnr, post):
     output = f"G({index}):\n"
     nodes = list(G.nodes())
     output += f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"
