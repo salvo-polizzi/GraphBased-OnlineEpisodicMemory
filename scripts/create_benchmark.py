@@ -145,10 +145,11 @@ def create_json_benchmark(video_uids_overlap, easg_graphs, mq_videos, nlq_videos
                 break
     return benchmark
 
+
 def filter_benchmark(benchmark):
     for item in benchmark:
         if "mq_annotations" not in benchmark[item] and "nlq_annotations" not in benchmark[item]:
-            benchmark.pop(item)
+            benchmark.pop(item) 
 
 def classify_queries(benchmark, candidate_labels=None):
     """
@@ -197,6 +198,41 @@ def classify_queries(benchmark, candidate_labels=None):
                         
                         results.append(classification)
     return results
+
+def create_new_train_set(classification_results, old_train):
+    # Build a mapping of (query, annotation_uid) -> classification for quick lookup
+    classification_map = {}
+    for result in classification_results:
+        query = result["query"]
+        annotation_uid = result["annotation_uid"]
+        classification = result["classification"]
+        classification_map[(query, annotation_uid)] = classification
+    
+    for video in old_train["videos"]:
+        for clip in video["clips"]:
+            for annotation in clip["annotations"]:
+                annotation_uid = annotation["annotation_uid"]
+                indices_to_remove = []
+                
+                for i, query_item in enumerate(annotation["language_queries"]):
+                    # Get the query text - might need to be adjusted based on actual structure
+                    if "query" in query_item:
+                        query_text = query_item["query"]
+                    else:
+                        print(f"Warning: query key not found in {query_item.keys()}")
+                        continue
+                    
+                    # Check if this query is in our classification results
+                    key = (query_text, annotation_uid)
+                    if key in classification_map:
+                        classification = classification_map[key]
+                        # If it's a "what I observed" query, mark for removal
+                        if "observed" in classification:
+                            indices_to_remove.append(i)
+                
+                # Remove the marked queries (in reverse order to avoid index shifting)
+                for i in sorted(indices_to_remove, reverse=True):
+                    annotation["language_queries"].pop(i)
 
 def main():
     parser = argparse.ArgumentParser(
@@ -301,6 +337,11 @@ def main():
     print(f"Type 1 (what I observed) queries: {len(type1_queries)}")
     print(f"Type 2 (what I did) queries: {len(type2_queries)}")
     print("benchmark effetively created")
+
+    create_new_train_set(results, nlq_train_data)
+    with open(f"{args.ego4d_path}/nlq_train_filtered.json", "w") as train_file:
+        json.dump(nlq_train_data, train_file)
+    print("new training data written into {args.ego4d_path}/nlq_train_filtered.json")
 
 
 if __name__ == "__main__":
