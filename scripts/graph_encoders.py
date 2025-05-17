@@ -1,6 +1,5 @@
 import networkx as nx
 
-
 def check_CW_exists(triplets):
     for triplet in triplets:
         if triplet[0] == "CW":
