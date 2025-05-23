@@ -2,8 +2,12 @@ import csv
 import json
 import argparse
 import re
-from openai import OpenAI
+import os
+import numpy as np
 
+from sentence_transformers import SentenceTransformer
+from sklearn.metrics.pairwise import cosine_similarity
+from openai import OpenAI
 from graph_encoders import graph_txt_to_nx, triplet_encoder, incident_encoder
 
 
@@ -92,6 +96,10 @@ openai = OpenAI(
     timeout=120  # Increased timeout to allow for longer processing
 )
 
+# Using as embedding model 
+embedding_model_name = 'all-MiniLM-L6-v2'
+embedding_model = SentenceTransformer(embedding_model_name)
+
 ENCODER_FNS = {"triplet": triplet_encoder, "incident": incident_encoder}
 PREDS_PATH = ""
 GRAPHS_MEMORY_PATH = ""
@@ -102,9 +110,53 @@ def print_prompt_to_txt(prompt):
     with open("prompt.txt", "w") as prompt_file:
         prompt_file.write(prompt)
 
-def build_nlq_prompt(encoder, video_uid):
+# --- Core RAG Functions ---
+
+def get_text_embeddings(texts):
+    """
+    Generates embeddings for a list of texts.
+    Args:
+        texts (list of str): The texts to embed.
+    Returns:
+        numpy.ndarray: A 2D array where each row is an embedding.
+    """
+    print(f"Generating embeddings for {len(texts)} texts using {embedding_model_name}...")
+    embeddings = embedding_model.encode(texts, convert_to_tensor=False)
+    # convert_to_tensor=False returns numpy arrays, which is fine for scikit-learn
+    print("Embeddings generated.")
+    return embeddings
+
+def retrieve_relevant_info(query, graphs_txt, graphs_embeddings, top_k=3):
+    """
+    Retrieves the top_k most relevant documents for a given query.
+    Args:
+        query (str): The user's query.
+        documents (list of str): The list of original text documents.
+        document_embeddings (numpy.ndarray): Pre-computed embeddings for the documents.
+        top_k (int): The number of most relevant documents to return.
+    Returns:
+        list of str: The top_k most relevant document texts.
+    """
+    print(f"Retrieving top {top_k} relevant documents for query: '{query}'")
+    query_embedding = embedding_model.encode([query], convert_to_tensor=False)
+
+    # Calculate cosine similarity between the query embedding and all document embeddings
+    similarities = cosine_similarity(query_embedding, graphs_embeddings)[0]
+    # [0] because cosine_similarity returns a 2D array, even for a single query
+
+    # Get the indices of the top_k most similar documents
+    # argsort sorts in ascending order, so we take the last 'top_k' elements after sorting
+    # and then reverse them to get descending order.
+    top_k_indices = np.argsort(similarities)[-top_k:][::-1]
+
+    relevant_graphs = [graphs_txt[i] for i in top_k_indices]
+    print(f"Retrieved {len(relevant_graphs)} documents.")
+    return relevant_graphs
+# ------------ 
+
+def generate_prompt(graph_encoder, video_uid):
     prompt = "Context:\n"
-    prompt += INTRO_TRIPLET_PROMPT if encoder == "triplet" else INTRO_INCIDENT_PROMPT
+    prompt += INTRO_TRIPLET_PROMPT if graph_encoder == "triplet" else INTRO_INCIDENT_PROMPT
     prompt += "\n\nAvailable action scene graphs:\n"
     with open(GRAPHS_MEMORY_PATH, "r") as csvfile:
         csv_reader = csv.DictReader(csvfile)
@@ -113,13 +165,51 @@ def build_nlq_prompt(encoder, video_uid):
             if row["graph_txt"] == "" or row["video_uid"] != video_uid:
                 continue
             G = graph_txt_to_nx(row["graph_txt"])
-            prompt += ENCODER_FNS[encoder](
+            prompt += ENCODER_FNS[graph_encoder](
                 G, index, row["pre"], row["pnr"], row["post"]
             )
             prompt += "\n"
             index += 1
 
     return prompt
+
+# Use RAG to give the model a relevant context
+def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query):
+    prompt = "Context:\n"
+    prompt += INTRO_TRIPLET_PROMPT if graph_encoder == "triplet" else INTRO_INCIDENT_PROMPT
+    prompt += "\n\nRelevant action scene graphs:\n"
+    with open(GRAPHS_MEMORY_PATH, "r") as csvfile:
+        csv_reader = csv.DictReader(csvfile)
+        index = 0
+        all_graphs_txt = [] # contains all graphs as a text for embedding
+        all_graphs_values = {} # contains all associated value to each graph
+        for row in csv_reader:
+            if row["graph_txt"] == "" or row["video_uid"] != video_uid:
+                continue
+            else:
+                graph_values = [index, row["pre"], row["pnr"], row["post"]]
+                all_graphs_values.setdefault(row["graph_txt"], graph_values)
+                all_graphs_txt.append(row["graph_txt"])
+                index += 1
+
+        # 1. Get embeddings for all graphs 
+        graph_embeddings = get_text_embeddings(all_graphs_txt)
+
+        # 2. Retrieve relevant graphs 
+        relevant_graphs = retrieve_relevant_info(query, all_graphs_txt, graph_embeddings, top_k=5)
+
+        print("\n--- Relevant Context Found ---")
+        for i, doc in enumerate(relevant_graphs):
+            print(f"Context {i+1}: {doc[:100]}...") # Print first 100 chars
+        
+        for graph in relevant_graphs:
+            G = graph_txt_to_nx(graph)
+            graph_values = all_graphs_values[graph]
+            prompt += ENCODER_FNS[graph_encoder](G, graph_values[0], graph_values[1], graph_values[2], graph_values[3])
+            prompt += "\n"
+
+    return prompt
+
 
 def extract_guesses_from_text(text):
     """
@@ -202,7 +292,8 @@ def get_nlq_predictions(encoder):
                 ):
                     continue
                 
-                prompt = build_nlq_prompt(encoder, video_uid)
+                #prompt = generate_prompt(encoder, video_uid)
+                prompt = generate_prompt_with_relevant_graphs(encoder, video_uid, query)
                 print_prompt_to_txt(prompt)
                 
                 try:
@@ -242,6 +333,7 @@ def get_nlq_predictions(encoder):
                         }
                         print(f"Prediction: {new_datum}")
                         predictions.append(new_datum)
+                        return
                     else:
                         print("Failed to parse response")
                 
