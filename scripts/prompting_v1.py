@@ -333,7 +333,6 @@ def get_nlq_predictions(encoder):
                         }
                         print(f"Prediction: {new_datum}")
                         predictions.append(new_datum)
-                        return
                     else:
                         print("Failed to parse response")
                 
