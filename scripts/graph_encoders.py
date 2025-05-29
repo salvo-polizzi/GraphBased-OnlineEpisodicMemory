@@ -48,7 +48,80 @@ def graph_txt_to_nx(graph_txt):
     return graph
 
 
-def triplet_encoder(G, index, pre, pnr, post):
+def get_name_objects(graphs_txt):
+    if not isinstance(graphs_txt, list):
+        return []
+    graphs_obj_names = []
+    
+    for graph_txt in graphs_txt:
+        G = graph_txt_to_nx(graph_txt) 
+        graph_items = set()
+        for node in G.nodes():
+            for successor in G.successors(node):
+                edge_attr = G[node][successor]["attr"]
+                if edge_attr != "action":
+                    if successor in ["both hands", "left hand", "right hand"]:
+                        continue
+                    graph_items.add(successor) 
+        items_str = ", ".join(graph_items)
+        graphs_obj_names.append(items_str)
+    return graphs_obj_names
+
+def get_verb_object_pairs(graphs_txt):
+    if not isinstance(graphs_txt, list):
+        return []
+    graphs_obj_verbs = []
+    
+    for graph_txt in graphs_txt:
+        G = graph_txt_to_nx(graph_txt) 
+        graph_items = set()
+        for node in G.nodes():
+            for successor in G.successors(node):
+                edge_attr = G[node][successor]["attr"]
+                if edge_attr != "action":
+                    if successor in ["both hands", "left hand", "right hand"]:
+                        continue
+                    verb_obj = "(" + node + ", " + successor + ")"
+                    graph_items.add(verb_obj) 
+        items_str = ", ".join(graph_items)
+        graphs_obj_verbs.append(items_str)
+    return graphs_obj_verbs
+
+def get_triplets(graphs_txt):
+    if not isinstance(graphs_txt, list):
+        return []
+    graphs_triplets = []
+
+    for graph_txt in graphs_txt:
+        G = graph_txt_to_nx(graph_txt)
+        triplet_str = ""
+        for i, j in G.edges():
+            triplet_str += f"({i}, {G[i][j]["attr"]}, {j}), "
+        graph_triplets.append(triplet_str.strip())
+
+    return graph_triplets
+        
+def get_incidents(graphs_txt):
+    if not isinstance(graphs_txt, list):
+        return []
+    graphs_incidents = []
+
+    for graph_txt in graphs_txt:
+        G = graph_txt_to_nx(graph_txt)
+        nodes = list(G.nodes())
+        incident_str = f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"
+
+        # first list CW connections
+        for node in nodes:
+            if len(list(G.neighbors(node))) > 0:
+                adjs = [f"{neigh} ({G[node][neigh]['attr']})" for neigh in G.adj[node]]
+                incident_str += f"{node} is connected to {', '.join(adjs)}.\n"
+
+    return graph_incidents
+
+
+def triplet_encoder(graph_txt, index, pre, pnr, post):
+    G = graph_txt_to_nx(graph_txt)
     output = f"G({index}):\n"
     for i, j in G.edges():
         output += f"({i}, {G[i][j]["attr"]}, {j}),\n"
@@ -56,7 +129,8 @@ def triplet_encoder(G, index, pre, pnr, post):
     return output.strip()
 
 
-def incident_encoder(G, index, pre, pnr, post):
+def incident_encoder(graph_txt, index, pre, pnr, post):
+    G = graph_txt_to_nx(graph_txt)
     output = f"G({index}):\n"
     nodes = list(G.nodes())
     output += f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"

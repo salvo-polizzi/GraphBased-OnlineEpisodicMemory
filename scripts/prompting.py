@@ -1,3 +1,4 @@
+import logging
 import csv
 import json
 import argparse
@@ -8,7 +9,7 @@ import numpy as np
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 from openai import OpenAI
-from graph_encoders import graph_txt_to_nx, triplet_encoder, incident_encoder
+from graph_encoders import triplet_encoder, incident_encoder, get_name_objects, get_verb_object_pairs, get_triplets, get_incidents
 
 
 INTRO_TRIPLET_PROMPT = """
@@ -100,6 +101,12 @@ openai = OpenAI(
 embedding_model_name = 'all-MiniLM-L6-v2'
 embedding_model = SentenceTransformer(embedding_model_name)
 
+EMBED_FNS = {
+    "triplet": get_triplets,
+    "incident": get_incidents,
+    "obj_names": get_name_objects,
+    "verb_objs": get_verb_object_pairs,
+}
 ENCODER_FNS = {"triplet": triplet_encoder, "incident": incident_encoder}
 PREDS_PATH = ""
 GRAPHS_MEMORY_PATH = ""
@@ -120,10 +127,10 @@ def get_text_embeddings(texts):
     Returns:
         numpy.ndarray: A 2D array where each row is an embedding.
     """
-    print(f"Generating embeddings for {len(texts)} texts using {embedding_model_name}...")
+    logging.info(f"Generating embeddings for {len(texts)} texts using {embedding_model_name}...")
     embeddings = embedding_model.encode(texts, convert_to_tensor=False)
     # convert_to_tensor=False returns numpy arrays, which is fine for scikit-learn
-    print("Embeddings generated.")
+    logging.info("Embeddings generated.")
     return embeddings
 
 def retrieve_relevant_info(query, graphs_txt, graphs_embeddings, top_k=3):
@@ -131,13 +138,13 @@ def retrieve_relevant_info(query, graphs_txt, graphs_embeddings, top_k=3):
     Retrieves the top_k most relevant documents for a given query.
     Args:
         query (str): The user's query.
-        documents (list of str): The list of original text documents.
-        document_embeddings (numpy.ndarray): Pre-computed embeddings for the documents.
+        graphs_txt (list of str): The list of original graphs.
+        graphs_embeddings (numpy.ndarray): Pre-computed embeddings for the documents.
         top_k (int): The number of most relevant documents to return.
     Returns:
         list of str: The top_k most relevant document texts.
     """
-    print(f"Retrieving top {top_k} relevant documents for query: '{query}'")
+    logging.info(f"Retrieving top {top_k} relevant documents for query: '{query}'")
     query_embedding = embedding_model.encode([query], convert_to_tensor=False)
 
     # Calculate cosine similarity between the query embedding and all document embeddings
@@ -150,7 +157,7 @@ def retrieve_relevant_info(query, graphs_txt, graphs_embeddings, top_k=3):
     top_k_indices = np.argsort(similarities)[-top_k:][::-1]
 
     relevant_graphs = [graphs_txt[i] for i in top_k_indices]
-    print(f"Retrieved {len(relevant_graphs)} documents.")
+    logging.info(f"Retrieved {len(relevant_graphs)} documents.")
     return relevant_graphs
 # ------------ 
 
@@ -164,9 +171,8 @@ def generate_prompt(graph_encoder, video_uid):
         for row in csv_reader:
             if row["graph_txt"] == "" or row["video_uid"] != video_uid:
                 continue
-            G = graph_txt_to_nx(row["graph_txt"])
             prompt += ENCODER_FNS[graph_encoder](
-                G, index, row["pre"], row["pnr"], row["post"]
+                row["graph_txt"], index, row["pre"], row["pnr"], row["post"]
             )
             prompt += "\n"
             index += 1
@@ -174,7 +180,7 @@ def generate_prompt(graph_encoder, video_uid):
     return prompt
 
 # Use RAG to give the model a relevant context
-def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query):
+def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query, embedding):
     prompt = "Context:\n"
     prompt += INTRO_TRIPLET_PROMPT if graph_encoder == "triplet" else INTRO_INCIDENT_PROMPT
     prompt += "\n\nRelevant action scene graphs:\n"
@@ -192,20 +198,24 @@ def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query):
                 all_graphs_txt.append(row["graph_txt"])
                 index += 1
 
+        if embedding != "simple":
+            graphs_to_embed = EMBED_FNS[embedding](all_graphs_txt) 
+        else:
+            graphs_to_embed = all_graphs_txt
+
         # 1. Get embeddings for all graphs 
-        graph_embeddings = get_text_embeddings(all_graphs_txt)
+        graph_embeddings = get_text_embeddings(graphs_to_embed)
 
         # 2. Retrieve relevant graphs 
         relevant_graphs = retrieve_relevant_info(query, all_graphs_txt, graph_embeddings, top_k=5)
 
-        print("\n--- Relevant Context Found ---")
+        logging.info("\n--- Relevant Context Found ---")
         for i, doc in enumerate(relevant_graphs):
-            print(f"Context {i+1}: {doc[:100]}...") # Print first 100 chars
+            logging.info(f"Context {i+1}: {doc[:100]}...") # Print first 100 chars
         
         for graph in relevant_graphs:
-            G = graph_txt_to_nx(graph)
             graph_values = all_graphs_values[graph]
-            prompt += ENCODER_FNS[graph_encoder](G, graph_values[0], graph_values[1], graph_values[2], graph_values[3])
+            prompt += ENCODER_FNS[graph_encoder](graph, graph_values[0], graph_values[1], graph_values[2], graph_values[3])
             prompt += "\n"
 
     return prompt
@@ -273,7 +283,7 @@ def extract_single_guess_from_text(text):
     return None
 
 # get predictions in the format required for eval
-def get_nlq_predictions(encoder):
+def get_nlq_predictions(encoder, rag=False, embedding="simple"):
     predictions = []
 
     with open(BENCHMARK_PATH, "r") as benchmark_file:
@@ -293,11 +303,17 @@ def get_nlq_predictions(encoder):
                     continue
                 
                 #prompt = generate_prompt(encoder, video_uid)
-                prompt = generate_prompt_with_relevant_graphs(encoder, video_uid, query)
+                if rag:
+                    prompt = generate_prompt_with_relevant_graphs(
+                        encoder, video_uid, query, embedding
+                    )
+                else:
+                    prompt = generate_prompt(encoder, video_uid)
+
                 print_prompt_to_txt(prompt)
                 
                 try:
-                    print(f"Sending query: {query}")
+                    logging.info(f"Sending query: {query}")
                     
                     # Use the standard OpenAI client directly
                     completion = openai.chat.completions.create(
@@ -311,19 +327,19 @@ def get_nlq_predictions(encoder):
                     
                     content = completion.choices[0].message.content
                     # Uncomment for debugging
-                    # print(f"Raw response: {content}")
+                    # logging.info(f"Raw response: {content}")
                     
                     # Parse the response to get multiple guesses
                     guesses = extract_guesses_from_text(content)
                     
                     if guesses:
-                        print(f"Parsed {len(guesses)} guesses")
+                        logging.info(f"Parsed {len(guesses)} guesses")
                         # Convert guesses to the required prediction format
                         predicted_times = []
                         for i, guess in enumerate(guesses):
                             predicted_times.append([guess["start_frame"], guess["end_frame"]])
                             # Print condensed version of each guess
-                            print(f"Guess {i+1}: Start={guess['start_frame']}, End={guess['end_frame']}")
+                            logging.info(f"Guess {i+1}: Start={guess['start_frame']}, End={guess['end_frame']}")
                         
                         new_datum = {
                             "video_uid": video_uid,
@@ -331,13 +347,13 @@ def get_nlq_predictions(encoder):
                             "query_idx": index,
                             "predicted_times": predicted_times,
                         }
-                        print(f"Prediction: {new_datum}")
+                        logging.info(f"Prediction: {new_datum}")
                         predictions.append(new_datum)
                     else:
-                        print("Failed to parse response")
+                        logging.info("Failed to parse response")
                 
                 except Exception as e:
-                    print(f"Error processing query: {e}")
+                    logging.info(f"Error processing query: {e}")
                     continue
 
     return predictions
@@ -368,6 +384,24 @@ def main():
         help="Path to json file to store predictions",
         required=True,
     )
+    parser.add_argument(
+        "-r",
+        "--rag",
+        action="store_true",
+        help="Use RAG to retrieve the most appropriate graphs for the context"
+    )
+    parser.add_argument(
+        "--embedding",
+        choices=["simple","triplet","incident","obj_names","verb_objs"],
+        default="simple",
+        help="Embedding chosen for graphs (default: simple)"
+    )
+    parser.add_argument(
+        "--window",
+        choices=["1","3"]
+        default="1",
+        help="Number of temporal adjacent graphs to retrieve for RAG" 
+    )
 
     args = parser.parse_args()
 
@@ -377,14 +411,21 @@ def main():
     BENCHMARK_PATH = args.benchmark
     GRAPHS_MEMORY_PATH = args.graphs
     PREDS_PATH = args.predictions
+
+    logging.info(f"Benchmark Path: {BENCHMARK_PATH}")
+    logging.info(f"Graphs Annotated Path: {GRAPHS_MEMORY_PATH}")
     
-    predictions = get_nlq_predictions(args.encoder)
-    print(f"Total predictions: {len(predictions)}")
+    if args.rag:
+        logging.info(f"Using RAG for prompt - Embedding chosen: {args.embedding}")
+        predictions = get_nlq_predictions(args.encoder, rag=True, embedding=args.embedding)
+    else:
+        predictions = get_nlq_predictions(args.encoder)
+    logging.info(f"Total predictions: {len(predictions)}")
 
     # Write all predictions to file at once
     with open(PREDS_PATH, "w") as file_id:
         json.dump(predictions, file_id, indent=4)
-    print(f"Wrote {len(predictions)} predictions to {PREDS_PATH}")
+    logging.info(f"Wrote {len(predictions)} predictions to {PREDS_PATH}")
 
 if __name__ == "__main__":
     main()
