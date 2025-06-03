@@ -97,9 +97,9 @@ def get_triplets(graphs_txt):
         triplet_str = ""
         for i, j in G.edges():
             triplet_str += f"({i}, {G[i][j]["attr"]}, {j}), "
-        graph_triplets.append(triplet_str.strip())
+        graphs_triplets.append(triplet_str.strip())
 
-    return graph_triplets
+    return graphs_triplets
         
 def get_incidents(graphs_txt):
     if not isinstance(graphs_txt, list):
@@ -116,22 +116,23 @@ def get_incidents(graphs_txt):
             if len(list(G.neighbors(node))) > 0:
                 adjs = [f"{neigh} ({G[node][neigh]['attr']})" for neigh in G.adj[node]]
                 incident_str += f"{node} is connected to {', '.join(adjs)}.\n"
+        graphs_incidents.append(incident_str.strip())
 
-    return graph_incidents
+    return graphs_incidents
 
 
-def triplet_encoder(graph_txt, index, pre, pnr, post):
+def triplet_encoder(graph_txt, pre, pnr, post):
     G = graph_txt_to_nx(graph_txt)
-    output = f"G({index}):\n"
+    output = f"Graph:\n"
     for i, j in G.edges():
         output += f"({i}, {G[i][j]["attr"]}, {j}),\n"
     output += f"(PRE frame={pre}, PNR frame={pnr}, POST frame={post})\n"
     return output.strip()
 
 
-def incident_encoder(graph_txt, index, pre, pnr, post):
+def incident_encoder(graph_txt, pre, pnr, post):
     G = graph_txt_to_nx(graph_txt)
-    output = f"G({index}):\n"
+    output = f"Graph:\n"
     nodes = list(G.nodes())
     output += f"G describes a graph among {", ".join(nodes)}.\nIn this graph:\n"
 

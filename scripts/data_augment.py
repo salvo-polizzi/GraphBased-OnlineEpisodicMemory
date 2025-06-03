@@ -71,15 +71,15 @@ EXAMPLE INPUT (Illustrative sequence of graphs from one video_uid, formatted by 
 [
   {
     "graph_id": "vid1_g0", // Adjusted index to match typical encoder output
-    "graph_description": "G(0):\\nG describes a graph among CW, pick, drill, table, left hand.\\nIn this graph:\\nCW is connected to pick (action).\\npick is connected to drill (dobj), table (from), left hand (with).\\ndrill is connected to pick (acted_upon).\\ntable is connected to pick (location_of_action).\\nleft hand is connected to pick (instrument).\\n(PRE frame=1005, PNR frame=1021, POST frame=1060)"
+    "graph_description": "Graph:\\nG describes a graph among CW, pick, drill, table, left hand.\\nIn this graph:\\nCW is connected to pick (action).\\npick is connected to drill (dobj), table (from), left hand (with).\\ndrill is connected to pick (acted_upon).\\ntable is connected to pick (location_of_action).\\nleft hand is connected to pick (instrument).\\n(PRE frame=1005, PNR frame=1021, POST frame=1060)"
   },
   {
     "graph_id": "vid1_g1",
-    "graph_description": "G(1):\\nG describes a graph among CW, drill, wood, driller, left hand.\\nIn this graph:\\nCW is connected to drill (action).\\ndrill is connected to wood (dobj), driller (with), left hand (with).\\nwood is connected to drill (acted_upon).\\ndriller is connected to drill (instrument).\\nleft hand is connected to drill (instrument).\\n(PRE frame=1798, PNR frame=1843, POST frame=1904)"
+    "graph_description": "Graph:\\nG describes a graph among CW, drill, wood, driller, left hand.\\nIn this graph:\\nCW is connected to drill (action).\\ndrill is connected to wood (dobj), driller (with), left hand (with).\\nwood is connected to drill (acted_upon).\\ndriller is connected to drill (instrument).\\nleft hand is connected to drill (instrument).\\n(PRE frame=1798, PNR frame=1843, POST frame=1904)"
   },
   {
     "graph_id": "vid1_g2",
-    "graph_description": "G(2):\\nG describes a graph among CW, place, drill, workbench, left hand.\\nIn this graph:\\nCW is connected to place (action).\\nplace is connected to drill (dobj), workbench (on), left hand (with).\\ndrill is connected to place (acted_upon).\\nworkbench is connected to place (location_of_action).\\nleft hand is connected to place (instrument).\\n(PRE frame=3122, PNR frame=3135, POST frame=3146)"
+    "graph_description": "Graph:\\nG describes a graph among CW, place, drill, workbench, left hand.\\nIn this graph:\\nCW is connected to place (action).\\nplace is connected to drill (dobj), workbench (on), left hand (with).\\ndrill is connected to place (acted_upon).\\nworkbench is connected to place (location_of_action).\\nleft hand is connected to place (instrument).\\n(PRE frame=3122, PNR frame=3135, POST frame=3146)"
   }
 ]
 
@@ -267,13 +267,12 @@ def parse_llm_response_array(response_text: str) -> List[Dict[str, Any]]:
 def format_graph_for_prompt(graph_row, graph_idx_in_video, video_uid):
     """Formats a single graph row into the dictionary structure for the prompt's list."""
     g_txt = graph_row["graph_txt"]
-    G = graph_txt_to_nx(g_txt)
 
     # Reconstruct the G(i) style text for graph_description
     # This assumes graph_txt is already in the "CW - verb - ..." format
     # You might not need graph_txt_to_nx or incident_encoder if graph_txt is sufficient
     graph_description_str = (
-        f"{incident_encoder(G,graph_idx_in_video,graph_row['pre'],graph_row['pnr'],graph_row['post'])}"
+        f"{incident_encoder(g_txt,graph_row['pre'],graph_row['pnr'],graph_row['post'])}"
     )
 
     return {

@@ -11,6 +11,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from openai import OpenAI
 from graph_encoders import triplet_encoder, incident_encoder, get_name_objects, get_verb_object_pairs, get_triplets, get_incidents
 
+logging.basicConfig(level=logging.INFO)
 
 INTRO_TRIPLET_PROMPT = """
 You are an assistant that answers questions in natural language about events that happened in a first-person video. You'll be provided with a sequence of graphs describing the actions retrieved from a first-person view video.
@@ -19,14 +20,14 @@ YOUR TASK:
 Analyze the action scene graphs and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
 
 DATA STRUCTURE:
-The video is represented as triplet-style action scene graphs G(i), where each relationship is a triplet:
-- Each G(i) represents a sequential action in the video (G(1) happens first, then G(2), etc.)
-- For each action index i, the graph G(i) consists of triplets (node1, relation, node2):
+The video is represented as triplet-style action scene graphs, where each relationship is a triplet:
+- Each Graph represents a sequential action in the video 
+- For each action, the graph consists of triplets (node1, relation, node2):
   * (CW, action, verb)
   * (verb, direct object, object)
   * (verb, with, tool)
   * (object1, relation, object2)
-  * Each G(i) has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
+  * Each Graph has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
 
 Review the video scene graphs carefully and provide:
 1. Up to 5 possible answers, each containing:
@@ -59,9 +60,9 @@ YOUR TASK:
 Analyze the action scene graphs and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
 
 DATA STRUCTURE:
-The video is represented as incident-style action scene graphs G(i), where each node is described with all its connections:
-- Each G(i) represents a sequential action in the video (G(1) happens first, then G(2), etc.)
-- For each action index i, the graph G(i) lists:
+The video is represented as incident-style action scene graphs, where each node is described with all its connections:
+- Each Graph represents a sequential action in the video
+- For each action, the graph lists:
   * The camera wearer (CW) node and its connections
   * Each object node and all nodes it connects to
   * Each frame has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
@@ -71,6 +72,90 @@ Review the video scene graphs carefully and provide:
    - start_frame (integer): where the relevant action begins
    - end_frame (integer): where the relevant action ends
    - reasoning (string): your explanation for why you chose these frames
+
+YOUR RESPONSE MUST BE A JSON ARRAY OF OBJECTS:
+[
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  ...
+]
+
+Include at least 1 prediction and at most 5 predictions, ordered from most likely to least likely.
+"""
+
+INTRO_TRIPLET_PROMPT_RAG = """
+You are an assistant that answers questions in natural language about events that happened in a first-person video.
+You will be provided with a **selection of action scene graphs, pre-filtered to be most relevant to the user's query from a larger video.**
+These graphs represent specific actions and **may or may not contain the direct answer to the query.**
+
+YOUR TASK:
+Analyze **ONLY the provided action scene graphs** and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
+**Focus your search strictly within the temporal windows of the graphs provided below.**
+
+DATA STRUCTURE (for the provided graphs):
+The video is represented as triplet-style action scene graphs, where each relationship is a triplet:
+- Each Graph represents a sequential action in the video.
+- For each action, the graph consists of triplets (node1, relation, node2):
+  * (CW, action, verb)
+  * (verb, direct object, object)
+  * (verb, with, tool)
+  * (object1, relation, object2)
+  * Each Graph has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
+
+Review the **provided scene graphs** carefully and provide:
+1. Up to 5 possible answers, each containing:
+   - start_frame (integer): where the relevant action begins
+   - end_frame (integer): where the relevant action ends
+   - reasoning (string): your explanation for why you chose these frames **based SOLELY on the provided graphs. If you believe the answer is not in these graphs, clearly state this in your reasoning for your best estimation.
+
+YOUR RESPONSE MUST BE A JSON ARRAY OF OBJECTS:
+[
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  {
+    "start_frame": integer,
+    "end_frame": integer,
+    "reasoning": "your step-by-step reasoning for this prediction"
+  },
+  ...
+]
+
+Include at least 1 prediction and at most 5 predictions, ordered from most likely to least likely.
+"""
+
+INTRO_INCIDENT_PROMPT_RAG = """
+You are an assistant that answers questions in natural language about events that happened in a first-person video.
+You will be provided with a **selection of action scene graphs, pre-filtered to be most relevant to the user's query from a larger video.**
+These graphs represent specific actions and **may or may not contain the direct answer to the query.**
+
+YOUR TASK:
+Analyze **ONLY the provided action scene graphs** and identify up to 5 temporal windows where the query's answer might be visible, ordered by best match first.
+**Focus your search strictly within the temporal windows of the graphs provided below.**
+
+DATA STRUCTURE (for the provided graphs):
+The video is represented as incident-style action scene graphs, where each node is described with all its connections:
+- Each Graph represents a sequential action in the video.
+- For each action, the graph lists:
+  * The camera wearer (CW) node and its connections
+  * Each object node and all nodes it connects to
+  * Each frame has PRE, PNR, and POST frame numbers. The temporal window for an action spans from the PRE Frame to its POST Frame.
+
+Review the **provided scene graphs** carefully and provide:
+1. Up to 5 possible answers, each containing:
+   - start_frame (integer): where the relevant action begins
+   - end_frame (integer): where the relevant action ends
+   - reasoning (string): your explanation for why you chose these frames **based SOLELY on the provided graphs. If you believe the answer is not in these graphs, clearly state this in your reasoning for your best estimation.
 
 YOUR RESPONSE MUST BE A JSON ARRAY OF OBJECTS:
 [
@@ -156,9 +241,9 @@ def retrieve_relevant_info(query, graphs_txt, graphs_embeddings, top_k=3):
     # and then reverse them to get descending order.
     top_k_indices = np.argsort(similarities)[-top_k:][::-1]
 
-    relevant_graphs = [graphs_txt[i] for i in top_k_indices]
-    logging.info(f"Retrieved {len(relevant_graphs)} documents.")
-    return relevant_graphs
+    #relevant_graphs = [graphs_txt[i] for i in top_k_indices]
+    logging.info(f"Retrieved {len(top_k_indices)} documents.")
+    return top_k_indices 
 # ------------ 
 
 def generate_prompt(graph_encoder, video_uid):
@@ -172,7 +257,7 @@ def generate_prompt(graph_encoder, video_uid):
             if row["graph_txt"] == "" or row["video_uid"] != video_uid:
                 continue
             prompt += ENCODER_FNS[graph_encoder](
-                row["graph_txt"], index, row["pre"], row["pnr"], row["post"]
+                row["graph_txt"], row["pre"], row["pnr"], row["post"]
             )
             prompt += "\n"
             index += 1
@@ -180,10 +265,10 @@ def generate_prompt(graph_encoder, video_uid):
     return prompt
 
 # Use RAG to give the model a relevant context
-def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query, embedding):
+def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query, embedding, win_size):
     prompt = "Context:\n"
-    prompt += INTRO_TRIPLET_PROMPT if graph_encoder == "triplet" else INTRO_INCIDENT_PROMPT
-    prompt += "\n\nRelevant action scene graphs:\n"
+    prompt += INTRO_TRIPLET_PROMPT_RAG if graph_encoder == "triplet" else INTRO_INCIDENT_PROMPT_RAG
+    prompt += "\n\nRelevant action scene graphs (these are pre-selected based on the query and may not cover the entire video):\n"
     with open(GRAPHS_MEMORY_PATH, "r") as csvfile:
         csv_reader = csv.DictReader(csvfile)
         index = 0
@@ -207,16 +292,33 @@ def generate_prompt_with_relevant_graphs(graph_encoder, video_uid, query, embedd
         graph_embeddings = get_text_embeddings(graphs_to_embed)
 
         # 2. Retrieve relevant graphs 
-        relevant_graphs = retrieve_relevant_info(query, all_graphs_txt, graph_embeddings, top_k=5)
+        relevant_graphs_indices = retrieve_relevant_info(query, all_graphs_txt, graph_embeddings, top_k=5)
+        final_graphs_indices = set()
 
-        logging.info("\n--- Relevant Context Found ---")
+        # get temporal adjacent graphs (num = win_size)
+        for semantic_idx in relevant_graphs_indices:
+            final_graphs_indices.add(semantic_idx)
+            if win_size > 1:
+                num_neighbors_each_side = (win_size - 1) // 2
+                for i in range(1, num_neighbors_each_side + 1):
+                    if semantic_idx - i >= 0:
+                        final_graphs_indices.add(semantic_idx - i)
+                    if semantic_idx + i < len(all_graphs_txt):
+                        final_graphs_indices.add(semantic_idx + i)
+
+        relevant_graphs = [all_graphs_txt[i] for i in final_graphs_indices]
+        relevant_graphs_values = {graph: all_graphs_values[graph] for graph in relevant_graphs}
+        relevant_graph_values_sorted = sorted(relevant_graphs_values, key=lambda x: relevant_graphs_values[x][1])
+
+        logging.info(f"\n--- Relevant Context Found (Window: {win_size})---")
         for i, doc in enumerate(relevant_graphs):
             logging.info(f"Context {i+1}: {doc[:100]}...") # Print first 100 chars
-        
-        for graph in relevant_graphs:
+
+
+        for graph in relevant_graph_values_sorted:
             graph_values = all_graphs_values[graph]
-            prompt += ENCODER_FNS[graph_encoder](graph, graph_values[0], graph_values[1], graph_values[2], graph_values[3])
-            prompt += "\n"
+            prompt += ENCODER_FNS[graph_encoder](graph, graph_values[1], graph_values[2], graph_values[3])
+            prompt += "\n\n"
 
     return prompt
 
@@ -228,11 +330,13 @@ def extract_guesses_from_text(text):
     # Try to extract JSON array from the response
     json_match = re.search(r'```json\s*(\[.*?\])\s*```', text, re.DOTALL)
     if json_match:
+        logging.info("Regex matched json string")
         try:
             data = json.loads(json_match.group(1))
             if isinstance(data, list):
                 return data
         except json.JSONDecodeError:
+            logging.warning("Failed parsing json with regex matching")
             pass
     
     # Try to parse regular JSON array
@@ -244,6 +348,7 @@ def extract_guesses_from_text(text):
             # If it's a single object, convert to a list with one item
             return [data]
     except json.JSONDecodeError:
+        logging.warning("Failed to parse json with regular array")
         pass
     
     # If we can't extract a list, try to extract a single prediction and convert to list
@@ -283,7 +388,7 @@ def extract_single_guess_from_text(text):
     return None
 
 # get predictions in the format required for eval
-def get_nlq_predictions(encoder, rag=False, embedding="simple"):
+def get_nlq_predictions(encoder, prev_predictions=[], rag=False, embedding="simple", win_size=1):
     predictions = []
 
     with open(BENCHMARK_PATH, "r") as benchmark_file:
@@ -296,6 +401,21 @@ def get_nlq_predictions(encoder, rag=False, embedding="simple"):
         for annotation in benchmark_json[item]["nlq_annotations"]:
             annotation_uid = annotation["annotation_uid"]
             for index in range(len(annotation["language_queries"])):
+
+                # check if the query was already took in consideration
+                if prev_predictions:
+                    skip_pred = False
+                    for prediction in prev_predictions:
+                        prev_vuid = prediction["video_uid"]
+                        prev_auid = prediction["annotation_uid"]
+                        prev_idx = prediction["query_idx"]
+                        if (video_uid, annotation_uid, index) == (prev_vuid, prev_auid, prev_idx):
+                            skip_pred = True
+                            break
+                    if skip_pred:
+                        logging.info(f"Skipping query (already present): video {video_uid} - index {index}")
+                        continue
+
                 query = annotation["language_queries"][index]["query"]
                 if ("overlap_ts" not in annotation["language_queries"][index]
                     or annotation["language_queries"][index]["query_label"].find("did") == -1
@@ -305,7 +425,7 @@ def get_nlq_predictions(encoder, rag=False, embedding="simple"):
                 #prompt = generate_prompt(encoder, video_uid)
                 if rag:
                     prompt = generate_prompt_with_relevant_graphs(
-                        encoder, video_uid, query, embedding
+                        encoder, video_uid, query, embedding, win_size
                     )
                 else:
                     prompt = generate_prompt(encoder, video_uid)
@@ -322,12 +442,12 @@ def get_nlq_predictions(encoder, rag=False, embedding="simple"):
                             {"role": "system", "content": prompt},
                             {"role": "user", "content": query}
                         ],
-                        max_tokens=2000,
+                        stream=False
                     )
                     
                     content = completion.choices[0].message.content
                     # Uncomment for debugging
-                    # logging.info(f"Raw response: {content}")
+                    logging.info(f"Raw response: {content}")
                     
                     # Parse the response to get multiple guesses
                     guesses = extract_guesses_from_text(content)
@@ -398,8 +518,9 @@ def main():
     )
     parser.add_argument(
         "--window",
-        choices=["1","3"]
-        default="1",
+        type=int,
+        choices=[1,3],
+        default=1,
         help="Number of temporal adjacent graphs to retrieve for RAG" 
     )
 
@@ -414,13 +535,23 @@ def main():
 
     logging.info(f"Benchmark Path: {BENCHMARK_PATH}")
     logging.info(f"Graphs Annotated Path: {GRAPHS_MEMORY_PATH}")
+
+    prev_predictions = []
+    if os.path.exists(PREDS_PATH):
+        with open(PREDS_PATH, "r") as f:
+            prev_predictions = json.load(f)
+            if prev_predictions:
+                logging.info("Found previous predictions")
     
     if args.rag:
         logging.info(f"Using RAG for prompt - Embedding chosen: {args.embedding}")
-        predictions = get_nlq_predictions(args.encoder, rag=True, embedding=args.embedding)
+        predictions = get_nlq_predictions(args.encoder, prev_predictions=prev_predictions, rag=True, embedding=args.embedding, win_size=args.window)
     else:
         predictions = get_nlq_predictions(args.encoder)
     logging.info(f"Total predictions: {len(predictions)}")
+
+    if prev_predictions:
+        predictions.extend(prev_predictions)
 
     # Write all predictions to file at once
     with open(PREDS_PATH, "w") as file_id:
