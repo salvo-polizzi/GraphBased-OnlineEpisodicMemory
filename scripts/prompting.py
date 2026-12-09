@@ -177,7 +177,7 @@ Include at least 1 prediction and at most 5 predictions, ordered from most likel
 
 # Create the OpenAI client
 openai = OpenAI(
-    api_key="sk-54ad2244922b48c5ad34aff0fb1e1228",
+    api_key=os.environ.get("DEEPSEEK_API_KEY", "YOUR_API_KEY_HERE"),
     base_url="https://api.deepseek.com",
     timeout=120  # Increased timeout to allow for longer processing
 )
